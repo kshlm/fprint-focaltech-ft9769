@@ -1,0 +1,98 @@
+diff --git a/libfprint/drivers/focaltech_moc/focaltech_moc.c b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+index 8e319f4..93546d5 100644
+--- a/libfprint/drivers/focaltech_moc/focaltech_moc.c
++++ b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+@@ -1091,6 +1091,25 @@ focaltech_moc_get_enrolled_info_item (FpiDeviceFocaltechMoc *self,
+         }
+     }
+ 
++  /* Firmware without the 0xaf user-id table (it answers 0x09) still reports
++   * its template UIDs through the 0xab list; find those too, so that the
++   * delete-by-uid command (0xa8) is actually sent. */
++  for (i = 0; i < FOCALTECH_MOC_MAX_FINGERS; i++)
++    {
++      struct UserId *known = &data->enrolled_info->user_id[i];
++
++      if (known->uid[0] == 0 && known->uid[31] == 0)
++        continue;
++
++      if (memcmp (known->uid, uid, sizeof (known->uid)) == 0)
++        {
++          *pitem = &data->enrolled_info->items[i];
++          *index = i;
++          ret = 0;
++          break;
++        }
++    }
++
+   return ret;
+ }
+ 
+@@ -1153,6 +1172,13 @@ focaltech_moc_get_enrolled_list_cb (FpiDeviceFocaltechMoc *self,
+                       g_autofree gchar *userid_safe = NULL;
+                       const gchar *username;
+ 
++                      if (item->user_id[0] == '\0')
++                        {
++                          /* Found through the list fallback: no user id to fill in. */
++                          g_ptr_array_add (data->list_result, g_object_ref_sink (print));
++                          continue;
++                        }
++
+                       userid_safe = g_strndup ((const char *) &item->user_id, FOCALTECH_MOC_USER_ID_LENGTH);
+                       fp_dbg ("%s", userid_safe);
+                       fpi_print_fill_from_user_id (print, userid_safe);
+@@ -1165,6 +1191,11 @@ focaltech_moc_get_enrolled_list_cb (FpiDeviceFocaltechMoc *self,
+                                    username,
+                                    sizeof (data->enrolled_info->user_des[index].username));
+                     }
++                  else
++                    {
++                      /* No user-id table on this firmware: remember the list UID. */
++                      memcpy (data->enrolled_info->user_id[i].uid, user_id->uid, 32);
++                    }
+ 
+                   g_ptr_array_add (data->list_result, g_object_ref_sink (print));
+                 }
+@@ -1740,6 +1771,7 @@ focaltech_delete_run_state (FpiSsm *ssm, FpDevice *device)
+ 
+         if (self->delete_slot != -1)
+           {
++            self->delete_by_uid_sent = TRUE;
+             cmd_len = sizeof (struct UserId);
+             resp_len = 0;
+             cmd_buf = focaltech_moc_compose_cmd (0xa8, user_id, cmd_len);
+@@ -1802,7 +1834,12 @@ focaltech_delete_run_state (FpiSsm *ssm, FpDevice *device)
+           }
+         else
+           {
+-            fpi_device_delete_complete (FP_DEVICE (self), NULL);
++            /* Reaching this without having sent 0xa8 means the template is not
++             * on the sensor; do not report success, or the caller drops its
++             * record while the template (if any) stays. */
++            fpi_device_delete_complete (FP_DEVICE (self),
++                                        self->delete_by_uid_sent ?
++                                        NULL : fpi_device_error_new (FP_DEVICE_ERROR_DATA_NOT_FOUND));
+             fpi_ssm_next_state (self->task_ssm);
+           }
+ 
+@@ -1820,6 +1857,7 @@ focaltech_moc_delete_print (FpDevice *device)
+   data = g_new0 (FpActionData, 1);
+   data->enrolled_info = g_new0 (struct EnrolledInfo, 1);
+   data->list_result = g_ptr_array_new_with_free_func (g_object_unref);
++  self->delete_by_uid_sent = FALSE;
+ 
+   self->task_ssm = fpi_ssm_new (device,
+                                 focaltech_delete_run_state,
+diff --git a/libfprint/drivers/focaltech_moc/focaltech_moc.h b/libfprint/drivers/focaltech_moc/focaltech_moc.h
+index 9fcbec5..364f230 100644
+--- a/libfprint/drivers/focaltech_moc/focaltech_moc.h
++++ b/libfprint/drivers/focaltech_moc/focaltech_moc.h
+@@ -47,6 +47,7 @@ struct _FpiDeviceFocaltechMoc
+   gsize           cmd_len_in;
+   int             num_frames;
+   int             delete_slot;
++  gboolean        delete_by_uid_sent;
+   guint8          bulk_in_ep;
+   guint8          bulk_out_ep;
+ };

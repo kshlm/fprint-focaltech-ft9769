@@ -1,0 +1,28 @@
+diff --git a/libfprint/drivers/focaltech_moc/focaltech_moc.c b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+index 8e319f4..497a4f0 100644
+--- a/libfprint/drivers/focaltech_moc/focaltech_moc.c
++++ b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+@@ -380,6 +380,7 @@ fprint_set_uid (FpPrint *print, uint8_t *uid, size_t size)
+ 
+   var_uid = g_variant_new_fixed_array (G_VARIANT_TYPE_BYTE, uid, size, 1);
+   var_data = g_variant_new ("(@ay)", var_uid);
++  fp_dbg ("uid: %s", g_variant_print (var_data, FALSE));
+   fpi_print_set_type (print, FPI_PRINT_RAW);
+   fpi_print_set_device_stored (print, TRUE);
+   g_object_set (print, "fpi-data", var_data, NULL);
+@@ -807,10 +808,13 @@ focaltech_moc_identify_capture_cb (FpiDeviceFocaltechMoc *self,
+         }
+       else
+         {
+-          fpi_device_identify_report (FP_DEVICE (self), NULL, NULL, error);
++          GError *retry = fpi_device_retry_new (FP_DEVICE_RETRY_CENTER_FINGER);
++
++          fp_info ("focaltechmoc identify capture failed: %u", capture_result->error);
++          fpi_device_identify_report (FP_DEVICE (self), NULL, NULL, retry);
+           fpi_device_identify_complete (FP_DEVICE (self), NULL);
+ 
+-          fpi_ssm_mark_failed (self->task_ssm, fpi_device_retry_new (FP_DEVICE_RETRY_GENERAL));
++          fpi_ssm_mark_completed (self->task_ssm);
+         }
+     }
+ }

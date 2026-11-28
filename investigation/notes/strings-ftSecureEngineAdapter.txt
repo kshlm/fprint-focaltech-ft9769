@@ -1,0 +1,1920 @@
+!This program cannot be run in DOS mode.
+`.rdata
+@.data
+.pdata
+@_RDATA
+@.rsrc
+@.reloc
+f;D$Pw
+@SUVWAVAWH
+A_A^_^][
+log2fileH
+@SATAWH
+|$0fE9d_
+pA_A\[
+@SATAWH
+|$0fE9d_
+pA_A\[
+@SVWAWH
+(A__^[
+UVWAUAVH
+ A^A]_^]
+|$ UATAUAVAWH
+\\\\\\\\
+A_A^A]A\]
+WATAUAVAWH
+@A_A^A]A\_
+SVWATAUAVAWH
+@A_A^A]A\_^[
+SVWATAUAVAWH
+l$xL;{
+0A_A^A]A\_^[
+SVWATAUAVAWH
+|$xL;c
+0A_A^A]A\_^[
+UVWATAUAVAWH
+ A_A^A]A\_^]
+@SWAVH
+VWAUAVAWH
+ A_A^A]_^
+|$ ATAVAWH
+ A_A^A\
+V8H;V@t
+|$ AVH
+|$ AVH
+UVWATAUAVAWH
+A_A^A]A\_^]
+UVWATAUAVAWH
+pA_A^A]A\_^]
+WAVAWH
+ A_A^_
+UVWATAUAVAWH
+X@H;XH
+`H;XHL
+A_A^A]A\_^]
+WAVAWH
+@A_A^_
+|$ AVH
+UVWATAUAVAWH
+A_A^A]A\_^]
+@SVWATAVAWH
+D$`Hcr
+xA_A^A\_^[
+X@H;XHt~ff
+`H;XHu
+|$ UATAUAVAWH
+X@H;XH
+G@H;XH
+A_A^A]A\]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+L$ SVWH
+L$ SWH
+L$ SWH
+UATAUAVAWH
+A_A^A]A\]
+d$ UAVAWH
+D$8H+D$@Hi
+L$ SUVWH
+@USVWATAUAVAWH
+x(D:t$PuoL
+A_A^A]A\_^[]
+@USVWAWH
+A__^[]
+@SVWAUAWH
+A_A]_^[
+A_A]_^[
+A_A]_^[
+@SUVWH
+WAVAWH
+@A_A^_
+@USATAVAWH
+A_A^A\[]
+A_A^A\[]
+@SVWAVH
+8L9y8upH
+HA^_^[
+HA^_^[
+HA^_^[
+HA^_^[
+HA^_^[
+\$ UWAUAVAWH
+A_A^A]_]
+@SVWAVAWH
+0A_A^_^[
+0A_A^_^[
+|$ AVH
+ H3E H3E
+ H3E H3E
+u0HcH<H
+D$H9D$ s"
+D8L$0uP
+VWATAVAWH
+ A_A^A\_^
+WATAUAVAWH
+A_A^A]A\_
+H;xXu5
+ffffff
+ffffff
+ffffff
+fA;8unI
+WATAUAVAWH
+A_A^A]A\_
+AUAVAWH
+u4I9}(
+;I9}(tiH
+0A_A^A]
+AUAVAWH
+u4I9}(
+;I9}(tiH
+0A_A^A]
+UVWATAUAVAWH
+`A_A^A]A\_^]
+UVWATAUAVAWH
+`A_A^A]A\_^]
+@USVWATAUAVAWH
+C0Hc	H
+A_A^A]A\_^[]
+@USVWATAUAVAWH
+d$dD;d$lt\
+A_A^A]A\_^[]
+UVWATAUAVAWH
+A_A^A]A\_^]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+WAVAWH
+9t$Pu	
+@SVWATAUAVAWH
+L!|$(L!
+D$0HcH
+pA_A^A]A\_^[
+SVWATAUAWH
+A_A]A\_^[
+B(I9A(u
+SVWATAUAVAWH
+0A_A^A]A\_^[
+SVWATAUAVAWH
+A_A^A]A\_^[
+t$ WATAUAVAWH
+ A_A^A]A\_
+UVWATAUAVAWH
+ A_A^A]A\_^]
+t^H91u
+UVWATAUAVAWH
+L$@D8l$Ht
+L!d$PH
+L$PD!d$X
+D8l$Ht
+D8l$Ht
+D8l$Ht
+A_A^A]A\_^]
+wKH9+u
+UAVAWH
+D88tS3
+L9:tgH
+<0t0<2t
+D$X$$h
+UATAUAVAWH
+L9d$Xt2A
+D8 t(H
+D8 tTH
+\$HD8d$PtB
+\$HD8d$QtB
+uSM9&tN
+D8d$ t
+A_A^A]A\]
+UAVAWH
+,0<	w 
+@8t$(t\H
+UATAUAVAWH
+D8)u#L
+)u%D8)t
+D8(tLH
+A_A^A]A\]
+` UAVAWH
+<>u<8\$8
+t$08\$8
+UAVAWH
+UAUAVH
+L97t{L
+\$ D8t$(uZH
+` UAVAWH
+UATAUAVAWH
+H!|$ H
+L$ !|$(
+<>u:D8t$(
+|$ D8t$(
+H!|$ H
+L$ !|$(
+A_A^A]A\]
+x UAVAWH
+LL9t$ u
+LL9t$ u
+LL9t$ u
+,0<	w"A
+8@t?E3
+x UAVAWH
+L$ SUVWH
+u$D8r(t
+D81uUL9r
+uED8r(t
+vAD8s(t
+u"8Z(t
+uF8Z(t
+vC8_(t
+u$D8r(t
+D81uUL9r
+uED8r(t
+vAD8s(t
+UVWATAUAVAWH
+ A_A^A]A\_^]
+SUVWATAUAVAWH
+f;\$$s
+f;\$|s
+f;\$0s
+f;\$4s
+f;\$8s
+f;\$@s
+f;\$Hs
+f;\$Ps
+f;\$Xs
+uf;\$\rsf;\$`s
+]f;\$dr[f;\$hs
+Ef;\$lrCf;\$ps
+f+D$tf;
+f;\$xs
+f;L$0r
+f;L$4r
+f;L$8r
+f;L$@r
+f;L$Hr
+rwf;L$X
+rcf;L$`
+rOf;L$h
+r;f;L$p
+f;L$xs
+f;L$0r
+rxf;L$X
+rdf;L$`
+rPf;L$h
+r<f;L$p
+f;T$0s
+f;T$4s
+f;T$8s
+f;T$@s
+f;T$Hr
+ryf;T$Pr
+rif;T$Xr
+rYf;T$`r
+rIf;T$hr
+r9f;T$pr
+f;T$xs
+E\$$E3
+A_A^A]A\_^][
+WAVAWH
+ A_A^_
+D$(fD;
+x UATAUAVAWH
+D+d$(H
+A_A^A]A\]
+UVWATAUAVAWH
+0A_A^A]A\_^]
+t$ WATAUAVAWH
+t$HA_A^A]A\_
+UVWATAUAVAWH
+L$<;L$H
+L$4+L$8
+L$4+L$@
+A_A^A]A\_^]
+SUVWATAVAWH
+A_A^A\_^][
+@USVWH
+UVWATAUAVAWH
+A_A^A]A\_^]
+x ATAVAWH
+ A_A^A\
+VWATAVAWH
+A_A^A\_^
+u3HcH<H
+u0HcH<H
+x AUAVAWH
+@A_A^A]
+VWATAVAWH
+?D8d$8t
+D8d$8t
+t'D8d$8t
+%D8d$8t
+A_A^A\_^
+WAVAWH
+@A_A^_
+VWATAVAWH
+f;\$$s
+f;\$,r
+f;\$4r
+f;\$<r
+f;\$Dr
+r{f;\$Lr
+rkf;\$Tr
+r[f;\$\
+rGf;\$d
+r3f;\$l
+f;\$$r
+f;\$,r
+ruf;\$T
+raf;\$\
+rMf;\$d
+r9f;\$l
+f;\$ts
+A_A^A\_^
+|$ AVH
+VWATAVAWH
+0A_A^A\_^
+VWATAVAWH
+0A_A^A\_^
+t$ WATAUAVAWH
+ A_A^A]A\_
+;D$Xs;
+8\$8t+H
+8\$8t+H
+8\$8t2H
+8\$8t(H
+8\$8t(H
+8\$8t+H
+8\$8t(H
+8\$8t+H
+8\$8t(H
+8\$8t(H
+8\$8t(H
+8\$8t+H
+WATAWH
+L9d$pu,
+0A_A\_
+@USVWATAVAWH
+D8d$Xt
+A_A^A\_^[]
+@USVWATAVAWH
+D8d$Xt
+A_A^A\_^[]
+@USVWATAUAWH
+D8l$Xt
+A_A]A\_^[]
+@USVWATAUAWH
+D8l$Xt
+A_A]A\_^[]
+@USVWATAVAWH
+D8d$Xt
+A_A^A\_^[]
+@USVWATAVAWH
+D8d$Xt
+A_A^A\_^[]
+D8t$8t
+D8t$8t
+D8t$8t
+D8t$8t
+D8t$8t
+D8t$8t
+D$@H;G
+D$@H;G
+D$@H;G
+D$@H;G
+D$@H;G
+D$@H;G
+|$ AVH
+D$0H;G
+|$ AVH
+D$0H;G
+|$ AVH
+D$0H;G
+|$ AVH
+D$0H;G
+|$ AVH
+D$0H;G
+|$ AVH
+D$0H;G
+CA< t(<#t
+t$ WAVAWH
+ A_A^_
+CA< t(<#t
+CA< t(<#t
+CA< t(<#t
+t$ WAVAWH
+CA< t(<#t
+ A_A^_
+CA< t(<#t
+VWATAUAVH
+ A^A]A\_^
+VWATAUAVH
+ A^A]A\_^
+AA< t(<#t
+AA< t(<#t
+AA< t(<#t
+AA< t(<#t
+AA< t(<#t
+AA< t(<#t
+<htl<jt\<lt4<tt$<wt
+!,X< w
+<htl<jt\<lt4<tt$<wt
+!,X< w
+<htl<jt\<lt4<tt$<wt
+!,X< w
+<htl<jt\<lt4<tt$<wt
+!,X< w
+<htl<jt\<lt4<tt$<wt
+!,X< w
+<htl<jt\<lt4<tt$<wt
+!,X< w
+t$ WAVAWH
+<Ct-<D
+<StW@:
+<g~{<itd<ntY<ot7<pt
+<utT@:
+D<P0@:
+k4+kP+
+0A_A^_
+t$ WAVAWH
+<Ct-<D
+<StW@:
+<g~{<itd<ntY<ot7<pt
+<utT@:
+D<P0@:
+k4+kP+
+0A_A^_
+t$ WAVAWH
+<Ct-<D
+<StW@:
+<g~{<itd<ntY<ot7<pt
+<utT@:
+D<P0@:
+k4+kP+
+0A_A^_
+t$ WAVAWH
+<Ct-<D
+<StW@:
+<g~{<itd<ntY<ot7<pt
+<utT@:
+D<P0@:
+k(+sPL
+0A_A^_
+t$ WAVAWH
+<Ct-<D
+<StW@:
+<g~{<itd<ntY<ot7<pt
+<utT@:
+D<P0@:
+k(+sPL
+0A_A^_
+t$ WAVAWH
+<Ct-<D
+<StW@:
+<g~{<itd<ntY<ot7<pt
+<utT@:
+D<P0@:
+k(+sPL
+0A_A^_
+VWAUAVAWH
+s4+sP+
+A_A^A]_^
+VWAUAVAWH
+s4+sP+
+A_A^A]_^
+VWAUAVAWH
+s4+sP+
+A_A^A]_^
+t$ WATAUAVAWH
+s(+kPH
+A_A^A]A\_
+t$ WATAUAVAWH
+s(+kPH
+A_A^A]A\_
+t$ WATAUAVAWH
+s(+kPH
+A_A^A]A\_
+yBgt	3
+|$ AWH
+{Bgt	3
+yBgt	3
+yBgt	3
+|$ AWH
+{Bgt	3
+yBgt	3
+WAVAWH
+ A_A^_
+VWAUAVAWH
+ A_A^A]_^
+WAVAWH
+ A_A^_
+WAVAWH
+ A_A^_
+VWAUAVAWH
+ A_A^A]_^
+WAVAWH
+ A_A^_
+WAVAWH
+ A_A^_
+VWAUAVAWH
+ A_A^A]_^
+WAVAWH
+ A_A^_
+WAVAWH
+ A_A^_
+VWAUAVAWH
+ A_A^A]_^
+WAVAWH
+ A_A^_
+D$8HcO(H
+D$8HcO(H
+D$8HcO(H
+D$8HcO(H
+,0<	w[D
+,0<	w[D
+WAVAWH
+ A_A^_
+x ATAVAWH
+ A_A^A\
+x ATAVAWH
+ A_A^A\
+WATAVH
+0A^A\_
+x ATAUAVH
+L9l$pu
+0A^A]A\
+L$ UVWATAUAVAWH
+0A_A^A]A\_^]
+T$ D)s
+UVWATAUAVAWH
+ A_A^A]A\_^]
+t$ WATAUAVAW
+A_A^A]A\_
+UVWAVAWH
+0A_A^_^]
+UVWAVAWH
+0A_A^_^]
+x ATAVAWH
+< t=<	t9
+ A_A^A\
+UVWAVAWH
+0A_A^_^]
+UVWAVAWH
+0A_A^_^]
+WAVAWH
+0A_A^_
+WAVAWH
+fA94@u
+fA94nu
+0A_A^_
+t$ WAVAWH
+ A_A^_
+WAVAWH
+ A_A^_
+WAVAWH
+ A_A^_
+WATAUAVAWH
+ A_A^A]A\_
+x ATAVAWH
+ A_A^A\
+D$0H!L$ H
+WAVAWH
+fE98t'
+0A_A^_
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+9Cu,fD9y
+fB9<{u
+fD9,pu
+t$`fD9+t$I
+x ATAVAWH
+ A_A^A\
+L$ SUVWH
+WATAUAVAWH
+0A_A^A]A\_
+\$ UVWATAUAVAWH
+fD9,Au
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+f9t$bu
+A_A^A]A\_^]
+H9L$Ht?H
+UVWATAUAVAWH
+fE9,Fu
+A_A^A]A\_^]
+u9!\$0
+L$ VWAVH
+@SUVWATH
+ A\_^][
+fD9t$b
+H!D$ H
+UVWATAUAVAWH
+D8T8>t
+A_A^A]A\_^]
+VWATAVAW
+A_A^A\_^
+WATAUAVAWH
+ A_A^A]A\_
+\$ UVWATAUAVAWH
+H!D$ H
+`A_A^A]A\_^]
+D$0H9D$8
+@8l$Ht
+L$ UVWH
+fD9	tvH
+fD9	t	H
+fD9	t	H
+fD9	t	H
+fA9	t	I
+WATAUAVAWH
+gfffffffH
+D8l$ht
+A_A^A]A\_
+8]8}KD
+u)9\$ ~GH
+\$ UVWATAUAVAWH
+DD8T$pu
+D8T$pt
+0A_A^A]A\_^]
+@SUVWATAUAVAWH
+8A_A^A]A\_^][
+x ATAVAWH
+0A_A^A\
+AUAVAWH
+ A_A^A]
+UVWATAUAVAWH
+@8t$HtsL
+`A_A^A]A\_^]
+WATAUAVAWH
+ A_A^A]A\_
+WATAUAVAWH
+ A_A^A]A\_
+u$D8r(t
+D81uUL9r
+uED8r(t
+vAD8s(t
+u$D8r(t
+fD91uTL9r
+uED8r(t
+v@D8s(t
+u"8Z(t
+uF8Z(t
+vB8_(t
+UVWATAUAVAWH
+`A_A^A]A\_^]
+UVWATAUAVAWH
+fA9<Cu
+fC9<`u
+A_A^A]A\_^]
+WATAUAVAWH
+0A_A^A]A\_
+H97u+A
+WATAUAVAWH
+0A_A^A]A\_
+H97u+A
+\$ UVWATAUAVAWH
+@8|$Ht
+@8|$Ht
+@8|$Ht
+D$XD9x
+@8|$ht
+@8|$ht
+@8|$ht
+A_A^A]A\_^]
+\$ UVWAVAWH
+f9|$^t&f
+f9|$`t
+A_A^_^]
+f9)u4H9j
+u%@8j(t
+u"8Z(t
+UVWATAUAVAWH
+L$&8\$&t,8Y
+@A_A^A]A\_^]
+fD94Fu
+UVWATAUAVAWH
+xWI96tRI
+0A_A^A]A\_^]
+WATAUAVAWH
+fB94ht	H
+xXI96tSI
+fC94wu
+0A_A^A]A\_
+fD94pt	H
+\$ VWATAUAVH
+D!l$xA
+@A^A]A\_^
+WAVAWH
+ A_A^_
+WAVAWH
+ A_A^_
+s WATAUAVAWH
+D$h9t$P
+A_A^A]A\_
+UATAUAVAWH
+A_A^A]A\]
+WATAUAVAWH
+A_A^A]A\_
+UATAUAVAWH
+A_A^A]A\]
+fD9	t(L
+@UATAUAVAWH
+e0A_A^A]A\]
+fB9<Hu
+fB9<@u
+fB9<Bu
+fB9,Nu
+fB9,Nu
+fB9,Nu
+fA9,Au
+f9)u:H
+fB94Ou
+x ATAVAWH
+ A_A^A\
+x ATAVAWH
+fG9$Ou
+0A_A^A\
+fB9<Hu
+fB9<@u
+fB9<Bu
+fD94Au
+fD94iu
+tSf91tNH
+tU;\$0tH
+WAVAWH
+ A_A^_
+@USVWATAVAWH
+tyfD9 tsH
+tQfD9 tK
+fD9$Hu
+@A_A^A\_^[]
+x ATAVAWH
+@A_A^A\
+u$D8r(t
+D81uUL9r
+uED8r(t
+vAD8s(t
+t#HcL$`H
+t#HcL$`H
+s WAVAWH
+0A_A^_
+u~9t$Xt
+UATAUAVAWH
+A_A^A]A\]
+ATAVAWH
+0A_A^A\
+WATAUAVAWH
+ A_A^A]A\_
+x ATAVAWH
+A_A^A\
+|$ UATAUAVAWH
+A_A^A]A\]
+HcD$PH
+HcD$HH
+@USVWATAUAVAWH
+D+l$0H
+D+l$4H
+|$pss%
+A_A^A]A\_^[]
+@USVWATAUAVAWH
+D+d$8H
+#D8d$`t
+A_A^A]A\_^[]
+l$ WAVAWH
+ A_A^_
+ATAUAVH
+L$ fff
+L$ |+L;
+A^A]A\
+@UATAUAVAWH
+H!T$0D
+ue!T$(H!T$ 
+A_A^A]A\]
+u$D8r(t
+D81uUL9r
+uED8r(t
+vAD8s(t
+UAVAWH
+D8}?t	H
+@UAVAWH
+e0A_A^]
+@SUVWATAVAWH
+A_A^A\_^][
+WAVAWH
+D8|$`t
+ A_A^_
+WAVAWH
+D8|$`t
+ A_A^_
+WAVAWH
+@A_A^_
+ATAVAWH
+ A_A^A\
+x ATAVAWH
+ A_A^A\
+WAVAWH
+fA94Ou
+0A_A^_
+UVWAVAWH
+@A_A^_^]
+ffffff
+fffffff
+@USVWATAUAVAWH
+e8A_A^A]A\_^[]
+ATAVAWH
+ A_A^A\
+USVWAVH
+A^_^[]
+USVWAVH
+A^_^[]
+u1!D$0H
+UVWATAUAVAWH
+0A_A^A]A\_^]
+UWATAVAWH
+D8&t4H
+A_A^A\_]
+ATAVAWH
+D8d$8t
+@A_A^A\
+t"HcM`H
+t"HcM`H
+u"HcMHH
+Verbose
+warning
+Unknown exception
+bad array new length
+string too long
+self_learning
+FEATURE
+unique_finger
+fast_verify
+bIsRescan
+iRescanTimes
+spa_enable
+ALGORITHM
+algorithm_mode
+enrollment_tips_enable
+non_finger_for_enroll
+non_finger_for_verify
+dirty_finger_enable
+dirty_finger_quality
+dirty_finger_cond
+enroll_duplicate_area_check_enable
+algorithm_max_templates
+enroll_max_templates
+enroll_score_threshold
+enroll_delta_threshold
+enroll_angle_threshold
+image_quality_score
+valid_area_scale
+get_image_retry
+verify_level
+update_level
+quickly_verify_enable
+verify_quality_score
+improve_level
+improve_enable
+update_template_area_threshold
+update_template_threshold
+update_template_outside_enable
+template_buffer_enable
+log_level
+DIAGNOSIS
+algorithm_log
+encrypt_log
+dump_fp_image
+en_statistics
+secureengine
+C:\ProgramData\focaltech\ff_config.ini
+[%s] I Loading configurations...
+[%s] W ini.load('%s') failed
+[%s] W failed to load from inifile, using defaults
+[%s] I feature.self_learning			: %s
+[%s] I feature.unique_finger			: %s
+[%s] I feature.fast_verify			: %s
+[%s] I feature.bIsRescan				: %s
+[%s] I feature.iRescanTimes			: %d
+[%s] I algo.spa_enable					: %s
+[%s] I algo.algorithm_mode				: %d
+[%s] I algo.enrollment_tips_enable		: %s
+[%s] I algo.non_finger_for_enroll			: %d
+[%s] I algo.non_finger_for_verify			: %d
+[%s] I algo.dirty_finger_enable			: %s
+[%s] I algo.dirty_finger_quality			: %d
+[%s] I algo.dirty_finger_cond				: %d
+[%s] I algo.enroll_duplicate_area_check_enable	: %s
+[%s] I algo.algorithm_max_templates		: %d
+[%s] I algo.enroll_max_templates			: %d
+[%s] I algo.enroll_score_threshold		: %d
+[%s] I algo.enroll_delta_threshold		: %d
+[%s] I algo.enroll_angle_threshold		: %d
+[%s] I algo.image_quality_score			: %d
+[%s] I algo.valid_area_scale				: %d
+[%s] I algo.get_image_retry				: %d
+[%s] I algo.verify_level					: %d
+[%s] I algo.update_level					: %d
+[%s] I algo.quickly_verify_enable			: %s
+[%s] I algo.verify_quality_score			: %d
+[%s] I algo.improve_level					: %d
+[%s] I algo.improve_enable				: %s
+[%s] I algo.update_template_area_threshold	: %d
+[%s] I algo.update_template_threshold		: %d
+[%s] I algo.update_template_outside_enable	: %s
+[%s] I algo.template_buffer_enable		: %s
+[%s] I diagnosis.log_level				: %s
+[%s] I diagnosis.log2file					: %s
+[%s] I diagnosis.algorithm_log			: %s
+[%s] I diagnosis.encrypt_log				: %s
+[%s] I diagnosis.dump_fp_image			: %s
+[%s] I diagnosis.en_statistics			: %s
+D:\FT_Proj\Dynabook\Adapter\trunk\Secure world\Secure world\adapters\common\ff_DeviceIoControl.h
+ff_io_ctrl_IsValidSensorHandle
+[%s] E error at %s[%s:%d]: Invalid hSensorHandle
+ff_io_ctrl_SpiWrite
+[%s] E error at %s[%s:%d]: '%s'.
+[%s] W DeviceIoWrite failed(r: %x)
+ff_io_ctrl_SpiRead
+[%s] W DeviceIoRead failed(r: %x)
+[%s] E error at %s[%s:%d]: sc read error in driver
+D:\FT_Proj\Dynabook\Adapter\trunk\Secure world\Secure world\adapters\common\DeviceIoControl.cpp
+ff_io_ctrl_WriteReadData
+[%s] W DeviceIoWriteRead failed(r: %x)
+Success
+Internal error
+Audit failed
+Communication error
+Null pointer
+Invalid buffer size
+Can't open file
+End of file
+Invalid parameters
+Check failed
+Device busy
+Out of memory
+Directory create failed
+Empty image
+Mkey BCC check
+Mkey not load
+Work key recover failed
+Main key recover failed
+Algorithm parameters revocer failed
+Rescan image failed
+Sgx error
+Lost enclave
+Recreated enclave
+Catastrophic failure
+Operation aborted
+Unspecified error
+One or more arguments are invalid
+Bad capture
+More data
+Invalid device state
+Unsupported data format
+No capture data
+Command successful
+args error
+timeout error
+invalid master key
+invalid cmd and master key
+invalid cmd
+low_level transfer error
+D:\FT_Proj\Dynabook\Adapter\trunk\Secure world\Secure world\adapters\common\event_report.cpp
+ff_event_register
+[%s] E error at %s[%s:%d]: EventRegister error 0x%x
+No available
+Verify
+Identify
+Enroll
+Enroll for verification
+Enroll for identification
+Unknown
+invalid string position
+map/set too long
+D:\FT_Proj\Dynabook\Adapter\trunk\Secure world\Secure world\adapters\common\inifile.cpp
+inifile::IniFile::getline
+[%s] E error at %s[%s:%d]: no enough memory!exit!
+inifile::IniFile::load
+[%s] E error at %s[%s:%d]: Open file failed
+[%s] E error at %s[%s:%d]: Out of memory
+[%s] E error at %s[%s:%d]: 
+[%s] E error at %s[%s:%d]: 
+[%s] E error at %s[%s:%d]: 
+[%s] E error at %s[%s:%d]: 
+inifile::IniFile::saveas
+[%s] E error at %s[%s:%d]: Open file failed.
+inifile::IniFile::setValue
+[%s] E error at %s[%s:%d]: no enough memory!
+[%s] I filename:[%s]
+[%s] I flags_:[
+[%s] I  %s 
+[%s] I ]
+[%s] I section:[%s]
+[%s] I comment:[%s]
+[%s] I     comment:%s
+[%s] I     parm   :%s=%s
+vector too long
+%02d:%02d:%02d.%03d %s
+C:\ProgramData\focaltech\statistics
+[%s] I Directory '%s' create failed.
+ff_statistics.dat
+[%s] W Open '%s' failed
+D:\FT_Proj\Dynabook\Adapter\trunk\Secure world\Secure world\adapters\common\statistics.cpp
+ff_save_statistics_data
+[%s] E error at %s[%s:%d]: fwrite failed
+[%s] I loading statistics data...
+[%s] W statistics version mismatch
+[%s] I reset all the statistics data...
+D:\FT_Proj\Dynabook\Adapter\trunk\Secure world\Secure world\adapters\engine_adapter\EngineAdapter.cpp
+[%s] E error at %s[%s:%d]: Null pointer.
+[%s] I Found %zu records in the result set
+EngineAdapterAttach
+[%s] E error at %s[%s:%d]: Invalid device state.
+EngineAdapterDetach
+EngineAdapterClearContext
+EngineAdapterQueryPreferredFormat
+EngineAdapterQueryIndexVectorSize
+EngineAdapterQueryHashAlgorithms
+EngineAdapterSetHashAlgorithm
+[%s] E error at %s[%s:%d]: Invalid args.
+EngineAdapterQuerySampleHint
+EngineAdapterAcceptSampleData
+[%s] I Get image data from driver
+[%s] E error at %s[%s:%d]: Unsupported biometric data format %d %d
+[%s] I AcceptSampleData purpose is %s...
+[%s] I Image state is ok.
+[%s] W rejecting image duo to Enroll/verify failed.
+[%s] W rejecting image duo to poor quality.
+[%s] W rejecting image duo too small erea.
+[%s] W rejecting image duo too repeat area.
+[%s] I Image state is DUPLCATE
+[%s] W rejecting image duo to other failed.
+EngineAdapterExportEngineData
+EngineAdapterVerifyFeatureSet
+[%s] E error at %s[%s:%d]: Enrollment in progressing 
+[%s] I Verify type: %d subfactor: %d
+[%s] I Verify Match
+[%s] I Verify no Match
+EngineAdapterIdentifyFeatureSet
+[%s] I IdentifyFeatureSet Match
+[%s] I IdentifyFeatureSet no Match
+EngineAdapterCreateEnrollment
+[%s] E error at %s[%s:%d]: ff_io_ctrl_WriteReadData(..FF_SC_CMD_MCU_ENROLL_COUNT..) = '%x' failed
+EngineAdapterUpdateEnrollment
+[%s] E error at %s[%s:%d]: context->acceptSampleData.state %d...
+[%s] E error at %s[%s:%d]: Invalid device state
+EngineAdapterGetEnrollmentStatus
+EngineAdapterGetEnrollmentHash
+EngineAdapterCheckForDuplicate
+EngineAdapterCommitEnrollment
+[%s] E error at %s[%s:%d]: ff_io_ctrl_WriteReadData(.., FF_SC_CMD_COMMIT_ENROLLMENT, ...) = '%x' failed 
+[%s] W Duplicate enrollment
+[%s] W nothing in database
+[%s] E error at %s[%s:%d]: AddRecord(..) = '%x', failed
+EngineAdapterDiscardEnrollment
+[%s] E error at %s[%s:%d]: ff_io_ctrl_WriteReadData(..,FF_SC_CMD_ENROLL_CANCEL, ..) = '%x' failed
+EngineAdapterControlUnit
+EngineAdapterControlUnitPrivileged
+EngineAdapterNotifyPowerChange
+EngineAdapterReserved_1
+EngineAdapterPipelineInit
+[%s] I mcu templates number: %d
+[%s] I MCU enroll templates empty, sync database!
+[%s] E error at %s[%s:%d]: QueryByContent...0x%08x
+[%s] W GetRecordCount(..) = '%x' no records
+[%s] E error at %s[%s:%d]: FirstRecord(..) = '%x' failed
+[%s] E error at %s[%s:%d]: GetCurrentRecord(..) = '%x' failed
+[%s] E error at %s[%s:%d]: DeleteRecord(..) = '%x' failed
+EngineAdapterPipelineCleanup
+EngineAdapterActivate
+[%s] I GetRecordsCount: %d
+[%s] E error at %s[%s:%d]: ff_io_ctrl_WriteReadData(..FF_SC_CMD_ENROLL_MAX_TEMPLATES..) = '%x' failed
+[%s] I Get enroll max templates from device: %d.
+[%s] E error at %s[%s:%d]: Active Protocol error: 0x%x
+EngineAdapterDeactivate
+EngineAdapterQueryExtendedInfo
+EngineAdapterIdentifyAll
+EngineAdapterSetEnrollmentSelector
+EngineAdapterSetEnrollmentParameters
+EngineAdapterQueryExtendedEnrollmentStatus
+EngineAdapterRefreshCache
+EngineAdapterCreateKey
+[%s] E error at %s[%s:%d]: The key identfier buffer is too small
+[%s] E error at %s[%s:%d]: The key cannot be creaeted
+EngineAdapterIdentifyFeatureSetSecure
+[%s] E error at %s[%s:%d]: The key identifier is invalid
+[%s] E error at %s[%s:%d]: EngineAdapterIdentifyFeatureSet(..) = '%x' failed
+[%s] E error at %s[%s:%d]: The biometric sensor driver does not support the requested data type
+[%s] E error at %s[%s:%d]: ff_hash_init(..) = '%x' failed
+[%s] E error at %s[%s:%d]: ff_hash_update(..) = '%x' failed
+[%s] E error at %s[%s:%d]: ff_hash_finalize(..) = '%x' failed
+EngineAdapterCreateEnrollmentAuthenticated
+[%s] I MCU templates more than 10
+[%s] E error at %s[%s:%d]: ff_io_ctrl_WriteReadData(..,FF_SC_CMD_CREAT_ENROLLMENT_AUTH, ..) = '%x' failed
+EngineAdapterIdentifyFeatureSetAuthenticated
+[%s] W No records ini the database matched the query
+[%s] E error at %s[%s:%d]: QueryByContent(..) = '%x' failed
+[%s] E error at %s[%s:%d]: ff_io_ctrl_WriteReadData(.., FF_SC_CMD_IDENTIFY_AUTHENTICATED, ..) = '%x' failed
+[%s] I identity success
+[%s] I Identify failed
+[%s] I ----8<--DLL_PROCESS_ATTACH(PID:%d TID:%d)-----
+[%s] I ----DLL_PROCESS_ATTACH(PID:%d TID:%d)--->8--
+isEnrollmentFull
+SyncFingerData
+[%s] E error at %s[%s:%d]: SyncFingerData param is valid
+[%s] E error at %s[%s:%d]: ff_io_ctrl_WriteReadData(..,FF_SC_CMD_ENROLL_REMOVE, ..) = '%x' failed
+WbioQueryEngineInterface
+[%s] E error at %s[%s:%d]: NULL pointer
+[%s] I Implementing EngineAdapter interface version %d.%d
+bad allocation
+bad function call
+regex_error(error_collate): The expression contained an invalid collating element name.
+regex_error(error_ctype): The expression contained an invalid character class name.
+regex_error(error_escape): The expression contained an invalid escaped character, or a trailing escape.
+regex_error(error_backref): The expression contained an invalid back reference.
+regex_error(error_brack): The expression contained mismatched [ and ].
+regex_error(error_paren): The expression contained mismatched ( and ).
+regex_error(error_brace): The expression contained mismatched { and }.
+regex_error(error_badbrace): The expression contained an invalid range in a { expression }.
+regex_error(error_range): The expression contained an invalid character range, such as [b-a] in most encodings.
+regex_error(error_space): There was insufficient memory to convert the expression into a finite state machine.
+regex_error(error_badrepeat): One of *?+{ was not preceded by a valid regular expression.
+regex_error(error_complexity): The complexity of an attempted match against a regular expression exceeded a pre-set level.
+regex_error(error_stack): There was insufficient memory to determine whether the regular expression could match the specified character sequence.
+regex_error(error_parse)
+regex_error(error_syntax)
+regex_error
+bad exception
+__based(
+__cdecl
+__pascal
+__stdcall
+__thiscall
+__fastcall
+__vectorcall
+__clrcall
+__eabi
+__swift_1
+__swift_2
+__ptr64
+__restrict
+__unaligned
+restrict(
+ delete
+operator
+`vftable'
+`vbtable'
+`vcall'
+`typeof'
+`local static guard'
+`string'
+`vbase destructor'
+`vector deleting destructor'
+`default constructor closure'
+`scalar deleting destructor'
+`vector constructor iterator'
+`vector destructor iterator'
+`vector vbase constructor iterator'
+`virtual displacement map'
+`eh vector constructor iterator'
+`eh vector destructor iterator'
+`eh vector vbase constructor iterator'
+`copy constructor closure'
+`udt returning'
+`local vftable'
+`local vftable constructor closure'
+ new[]
+ delete[]
+`omni callsig'
+`placement delete closure'
+`placement delete[] closure'
+`managed vector constructor iterator'
+`managed vector destructor iterator'
+`eh vector copy constructor iterator'
+`eh vector vbase copy constructor iterator'
+`dynamic initializer for '
+`dynamic atexit destructor for '
+`vector copy constructor iterator'
+`vector vbase copy constructor iterator'
+`managed vector copy constructor iterator'
+`local static thread guard'
+operator "" 
+operator co_await
+operator<=>
+ Type Descriptor'
+ Base Class Descriptor at (
+ Base Class Array'
+ Class Hierarchy Descriptor'
+ Complete Object Locator'
+`anonymous namespace'
+template-parameter-
+`template-parameter-
+generic-type-
+`generic-type-
+`non-type-template-parameter
+`template-type-parameter-
+`generic-class-parameter-
+`generic-method-parameter-
+nullptr
+`template-parameter
+`vtordispex{
+`vtordisp{
+`adjustor{
+`local static destructor helper'
+`template static data member constructor helper'
+`template static data member destructor helper'
+static 
+virtual 
+private: 
+protected: 
+public: 
+[thunk]:
+extern "C" 
+short 
+unsigned 
+volatile 
+volatile
+std::nullptr_t 
+std::nullptr_t
+<ellipsis>
+,<ellipsis>
+ noexcept
+double
+__int8
+__int16
+__int32
+__int64
+__int128
+<unknown>
+char8_t
+char16_t
+char32_t
+wchar_t
+decltype(auto)
+__w64 
+UNKNOWN
+signed 
+ volatile
+`unknown ecsu'
+union 
+struct 
+class 
+coclass 
+cointerface 
+const 
+cli::array<
+cli::pin_ptr<
+{flat}
+[aOni*{
+~ $s%r
+@b;zO]
+v2!L.2
+IND)ind)
+CorExitProcess
+`h````
+xpxxxx
+`h`hhh
+xwpwpp
+(null)
+AreFileApisANSI
+CompareStringEx
+EnumSystemLocalesEx
+FlsAlloc
+FlsFree
+FlsGetValue
+FlsSetValue
+GetActiveWindow
+GetDateFormatEx
+GetEnabledXStateFeatures
+GetLastActivePopup
+GetLocaleInfoEx
+GetProcessWindowStation
+GetSystemTimePreciseAsFileTime
+GetTimeFormatEx
+GetUserDefaultLocaleName
+GetUserObjectInformationW
+GetXStateFeaturesMask
+InitializeCriticalSectionEx
+IsValidLocaleName
+LCMapStringEx
+LCIDToLocaleName
+LocaleNameToLCID
+LocateXStateFeature
+MessageBoxA
+MessageBoxW
+RoInitialize
+RoUninitialize
+AppPolicyGetProcessTerminationMethod
+AppPolicyGetThreadInitializationType
+AppPolicyGetShowDeveloperDiagnostic
+AppPolicyGetWindowingModel
+SetThreadStackGuarantee
+SystemFunction036
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+January
+February
+August
+September
+October
+November
+December
+MM/dd/yy
+dddd, MMMM dd, yyyy
+HH:mm:ss
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+UTF-16LEUNICODE
+NAN(SNAN)
+nan(snan)
+NAN(IND)
+nan(ind)
+1#QNAN
+1#SNAN
+UUUUUU
+UUUUUU
+=imb;D
+1<.	/>:
+/>58d%
+>jtm}S
+)>6{1n
+r	Vr.>T
++f)>0'
+;H9>&X
+*StO9>T
+n03>Pu
+K~Je#>!
+bp(=>?g
+BC?>6t9^	c:>
+K&>.yC
+.xJ>Hf
+y\PD>!
+|b=})>
+c [1>H'
+uzKs@>
+3>N;kU
+	kE>fvw
+V6E>`"(5
+?UUUUUU
+?7zQ6$
+log10f
+_hypot
+_nextafter
+D:\FT_Proj\Dynabook\Adapter\trunk\Secure world\Secure world\adapters\engine_adapter\x64\Release\ftSecureEngineAdapter.pdb
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIC
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPX
+.CRT$XPXA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.gfids
+.rdata
+.rdata$CastGuardVftablesA
+.rdata$CastGuardVftablesC
+.rdata$r
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.xdata$x
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data$r
+.data$rs
+.pdata
+_RDATA
+.rsrc$01
+.rsrc$02
+EngineAdapter.dll
+WbioQueryEngineInterface
+GetLastError
+DeviceIoControl
+MultiByteToWideChar
+EventRegister
+EventUnregister
+EventProviderEnabled
+EventWrite
+OutputDebugStringA
+InitializeCriticalSection
+EnterCriticalSection
+LeaveCriticalSection
+DeleteCriticalSection
+GetLocalTime
+QueryPerformanceCounter
+QueryPerformanceFrequency
+GetTickCount
+HeapAlloc
+HeapFree
+GetProcessHeap
+GetCurrentProcessId
+GetCurrentThreadId
+GetTickCount64
+GetModuleFileNameW
+GetModuleHandleW
+BCryptOpenAlgorithmProvider
+BCryptGetProperty
+BCryptCloseAlgorithmProvider
+BCryptCreateHash
+BCryptHashData
+BCryptFinishHash
+BCryptDestroyHash
+KERNEL32.dll
+ADVAPI32.dll
+bcrypt.dll
+__C_specific_handler
+GetSystemTimeAsFileTime
+InitializeSListHead
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+IsDebuggerPresent
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetStartupInfoW
+IsProcessorFeaturePresent
+GetCurrentProcess
+TerminateProcess
+RtlPcToFileHeader
+RaiseException
+RtlUnwindEx
+InterlockedPushEntrySList
+InterlockedFlushSList
+SetLastError
+FlsAlloc
+FlsGetValue
+FlsSetValue
+FlsFree
+EncodePointer
+InitializeCriticalSectionEx
+ExitProcess
+FreeLibrary
+GetModuleHandleExW
+GetProcAddress
+ReadFile
+GetCurrentThread
+InitializeCriticalSectionAndSpinCount
+TlsAlloc
+TlsGetValue
+TlsSetValue
+TlsFree
+LoadLibraryExW
+GetDateFormatW
+GetTimeFormatW
+CompareStringW
+LCMapStringW
+GetLocaleInfoW
+IsValidLocale
+GetUserDefaultLCID
+EnumSystemLocalesW
+GetFileAttributesExW
+CreateDirectoryW
+HeapReAlloc
+CloseHandle
+GetStdHandle
+GetFileType
+WriteFile
+GetConsoleCP
+GetConsoleMode
+GetFileSizeEx
+SetFilePointerEx
+ReadConsoleW
+FindClose
+FindFirstFileExW
+FindNextFileW
+IsValidCodePage
+GetACP
+GetOEMCP
+GetCPInfo
+GetCommandLineA
+GetCommandLineW
+WideCharToMultiByte
+GetEnvironmentStringsW
+FreeEnvironmentStringsW
+SetEnvironmentVariableW
+SetConsoleCtrlHandler
+GetStringTypeW
+CreateFileW
+SetStdHandle
+FlushFileBuffers
+HeapSize
+SetEndOfFile
+WriteConsoleW
+OutputDebugStringW
+RtlUnwind
+                          
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+                          
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+.?AVbad_array_new_length@std@@
+.?AVbad_alloc@std@@
+.?AVexception@std@@
+.?AVruntime_error@std@@
+.?AVinvalid_argument@std@@
+.?AVlogic_error@std@@
+.?AVlength_error@std@@
+.?AVout_of_range@std@@
+.?AVoverflow_error@std@@
+.?AVbad_function_call@std@@
+.?AVregex_error@std@@
+.?AVbad_exception@std@@
+.?AVff_CriticalSection@@
+.?AVtype_info@@
+.?AVDNameNode@@
+.?AVcharNode@@
+.?AVpcharNode@@
+.?AVpDNameNode@@
+.?AVDNameStatusNode@@
+.?AVpairNode@@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+_(|JTvI/
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+210429000000Z
+360428235959Z0i1
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
+[K]taM?
+SA|X=G
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+jj@0HK4
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
+230626000000Z
+260721235959Z0
+Private Organization1
+280699001
+Hsinchu County1$0"
+FOCALTECH SYSTEMS CO., LTD.1$0"
+FOCALTECH SYSTEMS CO., LTD.0
+gp4b7s{86<,0
+Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0=
+http://www.digicert.com/CPS0
+http://ocsp.digicert.com0\
+Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0	
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+{kQq{Z
+20230913103527Z
+DigiCert, Inc.1;09
+2DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA0
+230714000000Z
+341013235959Z0H1
+DigiCert, Inc.1 0
+DigiCert Timestamp 20230
+Ihttp://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://ocsp.digicert.com0X
+Lhttp://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+l2|X/gGe
+(f*^[0
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+220323000000Z
+370322235959Z0c1
+DigiCert, Inc.1;09
+2DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA0
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+DigiCert Inc1
+www.digicert.com1$0"
+DigiCert Assured ID Root CA0
+220801000000Z
+311109235959Z0b1
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+]J<0"0i3
+v=Y]Bv
+http://ocsp.digicert.com0C
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+~qj#k"
+DigiCert, Inc.1;09
+2DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA
+230913103527Z0+
+/1(0&0$0"
+@WhA6o
+D#j*#b
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 20120
+230914191423Z
+240904191423Z0
+Washington1
+Redmond1
+Microsoft Corporation1;09
+2Microsoft Windows Hardware Compatibility Publisher0
+'V:VAP
+Microsoft Corporation1
+232825+5014930
+chttp://www.microsoft.com/pkiops/crl/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crl0
+ehttp://www.microsoft.com/pkiops/certs/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crt0
+ItEPxe
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+120418234838Z
+270418235838Z0
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 20120
+-g<'<V
+}PH.=C
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+p%|Yi1$
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 2012
+(https://www.microsoft.com/en-us/windows 0
+20240328114342.818Z0
+Washington1
+Redmond1
+Microsoft Corporation1-0+
+$Microsoft Ireland Operations Limited1&0$
+Thales TSS ESN:3BD4-4B80-69C31%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+231012190735Z
+250110190735Z0
+Washington1
+Redmond1
+Microsoft Corporation1-0+
+$Microsoft Ireland Operations Limited1&0$
+Thales TSS ESN:3BD4-4B80-69C31%0#
+Microsoft Time-Stamp Service0
+Ms1"|E
+Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+00K-dLL
+I~	x#Y
+#e[tz[0~
+A}}*6'
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+210930182225Z
+300930183225Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+as.,k{n?,	x
+Washington1
+Redmond1
+Microsoft Corporation1-0+
+$Microsoft Ireland Operations Limited1&0$
+Thales TSS ESN:3BD4-4B80-69C31%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+20240328120009Z
+20240329120009Z0w0=
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+zHu>bX'u
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 20120
+230914191423Z
+240904191423Z0
+Washington1
+Redmond1
+Microsoft Corporation1;09
+2Microsoft Windows Hardware Compatibility Publisher0
+'V:VAP
+Microsoft Corporation1
+232825+5014930
+chttp://www.microsoft.com/pkiops/crl/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crl0
+ehttp://www.microsoft.com/pkiops/certs/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crt0
+ItEPxe
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+120418234838Z
+270418235838Z0
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 20120
+-g<'<V
+}PH.=C
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+p%|Yi1$
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 2012
+(https://www.microsoft.com/en-us/windows 0
+DOB}E	
+20231101125416.069Z0
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:DC00-05E0-D9471%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+230525191221Z
+240201191221Z0
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:DC00-05E0-D9471%0#
+Microsoft Time-Stamp Service0
+28??v}X
+$QfgY$0
+Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+~~+M! 
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+210930182225Z
+300930183225Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+as.,k{n?,	x
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:DC00-05E0-D9471%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+20231101121836Z
+20231102121836Z0t0:
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+yBB$F]|
+	&d4s^
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 20120
+240516221606Z
+250514221606Z0
+Washington1
+Redmond1
+Microsoft Corporation1;09
+2Microsoft Windows Hardware Compatibility Publisher0
+Microsoft Corporation1
+232825+5023010
+chttp://www.microsoft.com/pkiops/crl/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crl0
+ehttp://www.microsoft.com/pkiops/certs/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crt0
+j_K-/o
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+120418234838Z
+270418235838Z0
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 20120
+-g<'<V
+}PH.=C
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+p%|Yi1$
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 2012
+(https://www.microsoft.com/en-us/windows 0
+zcg5JU
+20240827115056.881Z0
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:9600-05E0-D9471%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+231206184548Z
+250305184548Z0
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:9600-05E0-D9471%0#
+Microsoft Time-Stamp Service0
+=!:I^-/
+ylm>!x
+Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+210930182225Z
+300930183225Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+as.,k{n?,	x
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:9600-05E0-D9471%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+20240827042149Z
+20240828042149Z0t0:
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+,UP	aV% 

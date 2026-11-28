@@ -1,0 +1,9 @@
+# Local upstream mirror used during the investigation
+/libfprint/
+
+# Locally built packages
+*.pkg.tar.zst
+
+# Python bytecode
+__pycache__/
+*.py[cod]

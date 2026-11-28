@@ -1,0 +1,250 @@
+;
+; FtWbioDriverUmdf.inf
+;
+
+[Version]
+Signature="$Windows NT$"
+Class=Biometric
+ClassGuid={53D29EF7-377C-4D14-864B-EB3A85769359}
+Provider=%ManufacturerName%
+CatalogFile=FtWbioDriverUmdf.cat
+DriverVer = 08/26/2024,3.5.7911.4780
+PnpLockDown=1
+
+[Manufacturer]
+%ManufacturerName%=Standard, NTamd64.10.0...17763, NTamd64.10.0...22000
+;This driver package applies to Windows 10 (build 17763) and later only
+
+[Standard.NTamd64.10.0...17763]
+%DeviceName%=MyDevice_Install_10, USB\VID_2808&PID_A753	; RTS5813 + FT9769R2
+
+[Standard.NTamd64.10.0...22000]
+%DeviceName%=MyDevice_Install_11, USB\VID_2808&PID_A753	; RTS5813 + FT9769R2
+
+[SourceDisksFiles]
+FtWbioDriverUmdf.dll=1
+ftWbioEngineAdapter.dll=1
+FocalFpEventLog.dll=1
+ftSecureEngineAdapter.dll=1
+ftSecureSensorAdapter.dll=1
+ftSecureStorageAdapter.dll=1
+ftWbioStorageAdapter.dll=1
+focalFpSrvcDeamon.exe=1
+
+[SourceDisksNames]
+1 = %DiskName%
+
+;----------------------------------------------------
+;                       WIN10
+;----------------------------------------------------
+[MyDevice_Install_10.NT]
+CopyFiles=UMDriverCopy,UMEngineCopy,UMLogCopy
+Include=WINUSB.INF                      
+Needs=WINUSB.NT  
+
+[MyDevice_Install_10.NT.hw]
+AddReg=Biometric_Device_AddReg
+AddReg=DriverPlugInAddReg, DatabaseAddReg
+AddReg=EventLogAddReg
+
+[MyDevice_Install_10.NT.Events]
+AddEventProvider={771DC80D-CC87-462F-AB19-5DE0BFB14C38}, EventProviderInstall
+
+[MyDevice_Install_10.NT.Services]
+AddService=WUDFRd,0x000001fa,WUDFRD_ServiceInstall
+AddService=WinUsb,0x000001f8,WinUsb_ServiceInstall
+AddService=focalFpSrvcDeamon,0x00000800, focalFpSrvcDeamon_Install
+
+[MyDevice_Install_10.NT.Wdf]
+UmdfDispatcher=WinUsb
+UmdfService=FtWbioDriverUmdf,FtWbioDriverUmdf_Install
+UmdfServiceOrder=FtWbioDriverUmdf
+
+;----------------------------------------------------
+;                       WIN11
+;----------------------------------------------------
+[MyDevice_Install_11.NT]
+CopyFiles=UMDriverCopy,UMEngineCopy,UMLogCopy
+Include=WINUSB.INF                      
+Needs=WINUSB.NT
+
+[MyDevice_Install_11.NT.hw]
+Include=WUDFRD.INF                      
+Needs=WUDFRD.NT.HW
+Include=WINUSB.INF                      
+Needs=WINUSB.NT.HW
+AddReg=Biometric_Device_AddReg
+AddReg=DriverPlugInAddReg, DatabaseAddReg
+AddReg=EventLogAddReg
+
+[MyDevice_Install_11.NT.Events]
+AddEventProvider={771DC80D-CC87-462F-AB19-5DE0BFB14C38}, EventProviderInstall
+
+[MyDevice_Install_11.NT.Services]
+Include=WUDFRD.INF                      
+Needs=WUDFRD.NT.Services
+Include=WINUSB.INF                      
+Needs=WINUSB.NT.Services
+AddService=focalFpSrvcDeamon,0x00000800, focalFpSrvcDeamon_Install
+
+[MyDevice_Install_11.NT.Wdf]
+UmdfDispatcher=WinUsb
+UmdfService=FtWbioDriverUmdf,FtWbioDriverUmdf_Install
+UmdfServiceOrder=FtWbioDriverUmdf
+;----------------------------------------------------
+
+[focalFpSrvcDeamon_Install]
+DisplayName    = "Focalfp Service"
+ServiceType    = 0x00000110         ; SERVICE_WIN32_OWN_PROCESS
+StartType      = 4                  ; 2:auto 4:diable
+ErrorControl   = 1                  ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %12%\UMDF\focalFpSrvcDeamon.exe
+
+[DefaultUninstall.Service]
+DelService=focalFpSrvcDeamon,0x200
+
+[FtWbioDriverUmdf_Install]
+UmdfLibraryVersion=2.15.0 
+ServiceBinary=%12%\UMDF\FtWbioDriverUmdf.dll
+
+[WUDFRD_ServiceInstall]
+DisplayName = %WudfRdDisplayName%
+ServiceType = 1
+StartType = 3
+ErrorControl = 1
+ServiceBinary = %12%\WUDFRd.sys
+LoadOrderGroup = base
+
+[DestinationDirs]
+UMDriverCopy=12,UMDF ; copy to drivers\umdf
+UMEngineCopy=11, WinBioPlugins; copy to \Windows\System32\WinBioPlugins
+UMLogCopy=11,;
+
+[UMDriverCopy]
+FtWbioDriverUmdf.dll
+focalFpSrvcDeamon.exe
+
+[UMEngineCopy]
+ftWbioEngineAdapter.dll
+ftSecureEngineAdapter.dll
+ftSecureSensorAdapter.dll
+ftSecureStorageAdapter.dll
+ftWbioStorageAdapter.dll
+
+[UMLogCopy]
+FocalFpEventLog.dll
+
+[WinUsb_ServiceInstall]
+DisplayName     = %WinUsb_SvcDesc%
+ServiceType     = 1
+StartType       = 3
+ErrorControl    = 1
+ServiceBinary   = %12%\WinUSB.sys
+
+[SignatureAttributes]
+ftWbioEngineAdapter.dll=SignatureAttributes.WindowsHello
+FocalFpEventLog.dll=SignatureAttributes.WindowsHello
+FtWbioDriverUmdf.dll=SignatureAttributes.WindowsHello
+ftSecureEngineAdapter.dll=SignatureAttributes.WindowsHello
+ftSecureSensorAdapter.dll=SignatureAttributes.WindowsHello
+ftSecureStorageAdapter.dll=SignatureAttributes.WindowsHello
+ftWbioStorageAdapter.dll=SignatureAttributes.WindowsHello
+focalFpSrvcDeamon.exe=SignatureAttributes.WindowsHello
+
+[SignatureAttributes.WindowsHello]
+WindowsHello=true
+
+[Biometric_Device_AddReg]
+HKR,,"DeviceCharacteristics",0x10001,0x0100     ; Use same security checks on relative opens
+HKR,,"Security",,"D:P(A;;GA;;;BA)(A;;GA;;;SY)"  ; Allow generic-all access to Built-in administrators and Local system
+HKR,,"LowerFilters",0x00010008,"WinUsb"         ; FLG_ADDREG_TYPE_MULTI_SZ | FLG_ADDREG_APPEND
+HKR,,"Exclusive",0x10001,1
+HKR,,"SystemWakeEnabled",0x00010001,1
+HKR,,"DeviceIdleEnabled",0x00010001,1
+HKR,,"UserSetDeviceIdleEnabled",0x00010001,1
+HKR,,"DefaultIdleState",0x00010001,1
+HKR,,"DefaultIdleTimeout",0x00010001,10000
+HKR,,"WinUsbPowerPolicyOwnershipDisabled",0x00010001,1
+HKR,"WDF","WdfDirectedPowerTransitionEnable",0x00010001,1
+
+[DriverPlugInAddReg]
+HKR,,"Exclusive",0x10001,1
+HKR,WinBio\Configurations,DefaultConfiguration,,"0"
+HKR,WinBio\Configurations\0,SensorMode,0x00010001,1
+HKR,WinBio\Configurations\0,SystemSensor,0x00010001,1
+HKR,WinBio\Configurations\0,DatabaseId,,"1000F3B5-9412-490e-97BA-4AA5A1A171AE"
+HKR,WinBio\Configurations\0,EngineAdapterBinary,,"ftWbioEngineAdapter.dll"
+HKR,WinBio\Configurations\0,SensorAdapterBinary,,"WinBioSensorAdapter.dll"
+HKR,WinBio\Configurations\0,StorageAdapterBinary,,"ftWbioStorageAdapter.dll"
+
+HKR,WinBio\Configurations,VirtualSecureConfiguration,0x00010001,1
+HKR,WinBio\Configurations,SecureFingerprint,0x00010001,1
+HKR,WinBio\Configurations\1,DatabaseId,,"A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F"
+HKR,WinBio\Configurations\1,EngineAdapterBinary,,"ftSecureEngineAdapter.dll"
+HKR,WinBio\Configurations\1,SensorAdapterBinary,,"ftSecureSensorAdapter.dll"
+HKR,WinBio\Configurations\1,StorageAdapterBinary,,"ftSecureStorageAdapter.dll"
+HKR,WinBio\Configurations\1,VsmEngineAdapterBinary,,"WinBioVsmNullAdapter"
+HKR,WinBio\Configurations\1,VsmSensorAdapterBinary,,"WinBioVsmNullAdapter"
+HKR,WinBio\Configurations\1,VsmStorageAdapterBinary,,"WinBioVsmNullAdapter"
+HKR,WinBio\Configurations\1,SensorMode,0x00010001,2            
+HKR,WinBio\Configurations\1,SystemSensor,0x00010001,1         
+HKR,WinBio\Configurations\1,VirtualSecureMode,0x00010001,1 
+
+[DatabaseAddReg]
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{1000F3B5-9412-490e-97BA-4AA5A1A171AE},BiometricType,0x00010001,0x00000008
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{1000F3B5-9412-490e-97BA-4AA5A1A171AE},Attributes,0x00010001,0x00000001
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{1000F3B5-9412-490e-97BA-4AA5A1A171AE},Format,,"A2697CB9-B200-4BF5-9F40-3A8F699B4BD6"
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{1000F3B5-9412-490e-97BA-4AA5A1A171AE},InitialSize,0x00010001,0x00000020
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{1000F3B5-9412-490e-97BA-4AA5A1A171AE},AutoCreate,0x00010001,0x00000001
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{1000F3B5-9412-490e-97BA-4AA5A1A171AE},AutoName,0x00010001,0x00000001
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{1000F3B5-9412-490e-97BA-4AA5A1A171AE},FilePath,,""
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{1000F3B5-9412-490e-97BA-4AA5A1A171AE},ConnectionString,,""
+
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F},BiometricType,0x00010001,0x00000008
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F},Attributes,0x00010001,0x00000001
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F},Format,,"3B2F61F2-D8DF-40AF-B5A0-DDC0A6BCF589"
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F},InitialSize,0x00010001,0x00000020
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F},AutoCreate,0x00010001,0x00000001
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F},AutoName,0x00010001,0x00000001
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F},FilePath,,""
+HKLM,System\CurrentControlSet\Services\WbioSrvc\Databases\{A54C7305-DA2B-47E8-8F46-E9F2D5FBC06F},ConnectionString,,""
+
+[EventProviderInstall]
+ProviderName=FocalTechFP-ETWProvider
+ResourceFile=%%SYSTEMROOT%%\system32\FocalFpEventLog.dll
+MessageFile=%%SYSTEMROOT%%\system32\FocalFpEventLog.dll
+AddChannel=Focaltech-FingerprintProvider/Debug,0x02,Channel_Install
+
+[Channel_Install]
+Isolation = 1
+Enabled = 0
+LoggingMaxSize = 20971520
+
+[EventLogAddReg]
+HKLM,SYSTEM\CurrentControlSet\Control\WMI\Autologger\EventLog-Application\{771DC80D-CC87-462F-AB19-5DE0BFB14C38},"Enabled",0x00010001,1
+HKLM,SYSTEM\CurrentControlSet\Control\WMI\Autologger\EventLog-Application\{771DC80D-CC87-462F-AB19-5DE0BFB14C38},"EnableLevel",0x00010001,0
+HKLM,SYSTEM\CurrentControlSet\Control\WMI\Autologger\EventLog-Application\{771DC80D-CC87-462F-AB19-5DE0BFB14C38},"LoggerName",0x00000000,"EventLog-Application"
+HKLM,SYSTEM\CurrentControlSet\Control\WMI\Autologger\EventLog-Application\{771DC80D-CC87-462F-AB19-5DE0BFB14C38},"MatchAnyKeyword",0x000B0001,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00
+HKLM,SYSTEM\CurrentControlSet\Control\WMI\Autologger\EventLog-Application\{771DC80D-CC87-462F-AB19-5DE0BFB14C38},"MatchAllKeyword",0x000B0001,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00
+HKLM,SYSTEM\CurrentControlSet\Control\WMI\Autologger\EventLog-Application\{771DC80D-CC87-462F-AB19-5DE0BFB14C38},"EnableProperty",0x00010001,1
+
+HKLM,SYSTEM\CurrentControlSet\Services\EventLog\Application\focalTechFp,"ProviderGuid",0x00000000,"{771DC80D-CC87-462F-AB19-5DE0BFB14C38}"
+HKLM,System\CurrentControlSet\Services\EventLog\Application\focalTechFp,EventMessageFile,%REG_EXPAND_SZ%,"FocalFpEventLog.dll"
+HKLM,System\CurrentControlSet\Services\EventLog\Application\focalTechFp,TypesSupported,%REG_DWORD%,7
+HKLM,System\CurrentControlSet\Services\EventLog\Application\focalTechFp,CategoryMessageFile,%REG_EXPAND_SZ%,"FocalFpEventLog.dll"
+HKLM,System\CurrentControlSet\Services\EventLog\Application\focalTechFp,CategoryCount,%REG_DWORD%,3
+
+; =================== Generic ==================================
+[Strings]
+ManufacturerName="FocalTech Electronics Co.,Ltd" ;TODO: Replace with your manufacturer name
+ClassName="Biometric device" ; TODO: edit ClassName
+DiskName = "FocalTech FtWbioDriverUmdf Installation Disk"
+WudfRdDisplayName="Windows Driver Foundation - User-mode Driver Framework Reflector"
+DeviceName="FocalTech Fingerprint reader"
+WinUsb_SvcDesc="WinUSB Driver"
+; Registry Type
+REG_EXPAND_SZ   = 0x00020000
+REG_DWORD       = 0x00010001
+REG_MULTI_SZ    = 0x00010000
+REG_BINARY      = 0x00000001
+REG_SZ          = 0x00000000

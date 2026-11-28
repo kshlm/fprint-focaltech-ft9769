@@ -1,0 +1,12 @@
+code 0x04 (  4): Command successful
+code 0x05 (  5): %x
+code 0x15 ( 21): args error
+code 0x16 ( 22): %x
+code 0x80 (128): timeout error
+code 0x81 (129): %x
+code 0xa4 (164): invalid master key
+code 0xa5 (165): %x
+code 0xb5 (181): invalid cmd and master key
+code 0xb6 (182): %x
+code 0xe0 (224): invalid cmd
+code 0xe1 (225): low_level transfer error

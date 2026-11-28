@@ -1,0 +1,29 @@
+# INI keys read by ftSecureSensorAdapter.dll / ftSecureEngineAdapter.dll ([ALGORITHM]/[FEATURE]/[DIAGNOSIS] sections, via inifile.cpp)
+# No .ini ships in the driver package -> compiled-in defaults apply (0 in on-disk .data unless set by a runtime initializer).
+algorithm_max_templates
+dirty_finger_cond
+dirty_finger_enable
+dirty_finger_quality
+enroll_angle_threshold
+enroll_delta_threshold
+enroll_duplicate_area_check_enable
+enroll_max_templates
+enrollment_tips_enable
+enroll_score_threshold
+fast_verify
+get_image_retry
+image_quality_score
+improve_level
+iRescanTimes
+log_level
+non_finger_for_enroll
+non_finger_for_verify
+quickly_verify_enable
+template_buffer_enable
+unique_finger
+update_level
+update_template_area_threshold
+update_template_outside_enable
+update_template_threshold
+verify_level
+verify_quality_score

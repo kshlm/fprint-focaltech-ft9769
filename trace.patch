@@ -1,0 +1,58 @@
+diff --git a/libfprint/drivers/focaltech_moc/focaltech_moc.c b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+index 8e319f4..946bd10 100644
+--- a/libfprint/drivers/focaltech_moc/focaltech_moc.c
++++ b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+@@ -162,6 +162,19 @@ focaltech_moc_compose_cmd (uint8_t cmd, const uint8_t *data, uint16_t len)
+   return g_steal_pointer (&cmd_buf);
+ }
+ 
++/* Debug-only protocol trace (G_MESSAGES_DEBUG=all): the libfprint-side
++ * equivalent of a USBPcap capture. */
++static char *
++focaltech_moc_hexdump (const uint8_t *buf, gsize len)
++{
++  GString *s = g_string_new (NULL);
++
++  for (gsize i = 0; i < len; i++)
++    g_string_append_printf (s, "%02x ", buf[i]);
++
++  return g_string_free (s, FALSE);
++}
++
+ static int
+ focaltech_moc_check_cmd (uint8_t *response_buf, uint16_t len)
+ {
+@@ -254,6 +267,8 @@ fp_cmd_receive_cb (FpiUsbTransfer *transfer,
+       return;
+     }
+ 
++  fp_dbg ("<<< %s", focaltech_moc_hexdump (transfer->buffer, transfer->actual_length));
++
+   if (data->callback)
+     data->callback (self, transfer->buffer, transfer->actual_length, NULL);
+ 
+@@ -348,6 +363,8 @@ focaltech_moc_get_cmd (FpDevice *device, guint8 *buffer_out,
+   g_autoptr(FpiUsbTransfer) transfer = NULL;
+   CommandData *data = g_new0 (CommandData, 1);
+ 
++  fp_dbg (">>> %s", focaltech_moc_hexdump (buffer_out, length_out));
++
+   transfer = fpi_usb_transfer_new (device);
+   transfer->short_is_error = TRUE;
+   fpi_usb_transfer_fill_bulk_full (transfer, self->bulk_out_ep, buffer_out,
+@@ -803,6 +820,7 @@ focaltech_moc_identify_capture_cb (FpiDeviceFocaltechMoc *self,
+     {
+       if (capture_result->error == ERROR_NONE)
+         {
++          fp_dbg ("identify capture ok (remain %u)", capture_result->remain);
+           fpi_ssm_next_state (self->task_ssm);
+         }
+       else
+@@ -837,6 +855,7 @@ identify_status_report (FpiDeviceFocaltechMoc *self, FpPrint *print, GError *err
+                                                 (GEqualFunc) fp_print_equal,
+                                                 &index);
+ 
++      fp_dbg ("identify: %s", found ? "match" : "no match");
+       if (found)
+         fpi_device_identify_report (device, g_ptr_array_index (prints, index), print, NULL);
+       else

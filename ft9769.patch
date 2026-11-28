@@ -1,0 +1,12 @@
+diff --git a/libfprint/drivers/focaltech_moc/focaltech_moc.c b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+index 8e319f4..4c68f9e 100644
+--- a/libfprint/drivers/focaltech_moc/focaltech_moc.c
++++ b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+@@ -33,6 +33,7 @@ static const FpIdEntry id_table[] = {
+   { .vid = 0x2808,  .pid = 0x9e48,  },
+   { .vid = 0x2808,  .pid = 0xd979,  },
+   { .vid = 0x2808,  .pid = 0xa27a,  },
++  { .vid = 0x2808,  .pid = 0xa753,  },
+   { .vid = 0x2808,  .pid = 0xa959,  },
+   { .vid = 0x2808,  .pid = 0xa99a,  },
+   { .vid = 0x2808,  .pid = 0xa57a,  },

@@ -1,0 +1,39 @@
+# every immediate in the sensor command range used as mov/cmp operand, grouped by enclosing function
+0x180001528 CBiometricDevice::OnCaptureData               cmds: 0x3fx1, 0x80x2
+0x180001cd0                                               cmds: 0x30x1
+0x1800024ac CBiometricDevice::WinbioDriverUmdfCreateDevice cmds: 0x30x1
+0x1800032d0 CBiometricDevice::ff_device_clean_level_interrupt cmds: 0x8bx1
+0x1800037ec CBiometricDevice::on_device_died              cmds: 0x40x1
+0x180003a90 CBiometricDevice::on_device_died              cmds: 0xafx1
+0x180004238 ff_sc_FirmwareUpdateByTool                    cmds: 0x37x1
+0x180004440 ff_sc_GetImage                                cmds: 0x82x1
+0x180004630 CBiometricDevice::ff_sc_GetImageStateFromDev  cmds: 0x82x1
+0x180004ba0 ff_sc_GetUpgradeSTCount                       cmds: 0xa6x1
+0x180004cdc ff_sc_ReadData                                cmds: 0x40x1
+0x180004e18 CBiometricDevice::ff_sc_ReadInfo_directly     cmds: 0x30x1
+0x180004fe4 ff_sc_ReadSram                                cmds: 0x3dx1
+0x180005130 ff_sc_Sensor_Initial                          cmds: 0x3fx1
+0x18000531c ff_sc_SetupBootLoaderMode                     cmds: 0x80x1
+0x18000545c CBiometricDevice::ff_sc_WriteInfo             cmds: 0x84x1
+0x180005588 CBiometricDevice::ff_sc_WriteReadData         cmds: 0x8bx1
+0x1800056e8 ff_sc_check_DownloadSCFW                      cmds: 0x82x1
+0x1800057dc ff_sc_check_alive                             cmds: 0x32x1
+0x1800059a8 ff_sc_check_health                            cmds: 0x87x1
+0x180005df8 ff_sc_check_parameters                        cmds: 0x30x1
+0x180005eec ff_sc_config_device_mode                      cmds: 0x30x1
+0x1800061e0 ff_sc_config_power_mode                       cmds: 0xa0x2
+0x1800064c4 CBiometricDevice::ff_sc_config_power_mode     cmds: 0x40x2
+0x180006bd8 ff_sc_local_DownloadSCFirmware                cmds: 0x35x1
+0x180006ddc CBiometricDevice::ff_sc_local_DownloadSCFirmware cmds: 0x30x1
+0x180007f5c CBiometricDevice::ff_sc_st_config_power_mode  cmds: 0x34x1
+0x180008060 CBiometricDevice::ff_sc_st_config_power_mode  cmds: 0xd2x2
+0x180008c58 CBiometricDevice::ff_PowerNotificationInit    cmds: 0xa1x1, 0xa8x1
+0x1800090bc                                               cmds: 0xaax1
+0x18000ae7c                                               cmds: 0xadx2
+0x18000c330                                               cmds: 0xa0x1
+0x18000d5b4                                               cmds: 0x82x2
+0x18000d994                                               cmds: 0x82x2, 0xa3x1
+0x18000e2d0                                               cmds: 0xadx1
+0x18000f340                                               cmds: 0xd2x1
+0x18000f89c                                               cmds: 0x32x1
+0x180010218                                               cmds: 0x32x1

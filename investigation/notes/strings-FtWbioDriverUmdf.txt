@@ -1,0 +1,2189 @@
+!This program cannot be run in DOS mode.
+0v?g0iG
+`.rdata
+@.data
+.pdata
+@_RDATA
+@.rsrc
+@.reloc
+H;{Hu$H
+kH@8-'/
+H9khtZ@8-
+H9kht0L
+UVWATAUAVAWH
+I9]HtDI
+I9]ht.L
+PA_A^A]A\_^]
+WAVAWH
+ A_A^_
+` AUAVAWH
+@A_A^A]
+@SUVWATAVAWH
+fE9<\u
+PA_A^A\_^][
+@SUVWATAVAWH
+fE9<\u
+PA_A^A\_^][
+H SVWH
+l$ VWAVH
+WAVAWH
+ A_A^_
+WAVAWH
+VWATAVAWH
+A_A^A\_^
+f9|$pt
+t$ AVH
+UVWAVAWH
+0A_A^_^]
+l$ VWAVH
+|$ AVH
+t$ WATAUAVAWH
+A_A^A]A\_
+|$ ATAVAWH
+@A_A^A\
+UATAUAVAWH
+8RTS5u
+8RTS5u
+A_A^A]A\]
+f9D$ht
+H SVWH
+UVWAVAWH
+A_A^_^]
+L$ SUVWH
+L$ SUVWH
+L$P9\$Hv
+UVWAVAWH
+@A_A^_^]
+UVWATAUAVAWH
+@A_A^A]A\_^]
+l$ VWATAUAWH
+0A_A]A\_^
+UVWATAWH
+0A_A\_^]
+t$ UWATAVAWH
+0A_A^A\_]
+h VWAUAVAWH
+A_A^A]_^
+h VWAUAVAWH
+A_A^A]_^
+UVWAVAWH
+@A_A^_^]
+UVWATAVH
+@A^A\_^]
+WATAUAVAWH
+@A_A^A]A\_
+h VWAUAVAWH
+A_A^A]_^
+UVWATAUAVAWH
+v!D85'
+@A_A^A]A\_^]
+WAVAWH
+L9sht:
+0A_A^_
+WAVAWH
+@A_A^_
+t[H;{Hu
+USVWATAUAVAWH
+XA_A^A]A\_^[]
+UVAUAVAWH
+@A_A^A]^]
+UVAUAVAWH
+@A_A^A]^]
+UVAUAVAWH
+@A_A^A]^]
+UVATAUAVH
+@A^A]A\^]
+t$ UWAUAVAWH
+uu)D8j
+A_A^A]_]
+@USVWATAUAVAWH
+XA_A^A]A\_^[]
+x ATAVAWH
+0A_A^A\
+WATAUAVAWH
+A_A^A]A\_
+` AUAVAWH
+`\L9`HtJD8`ZtD
+tfL9cHt`L
+u,D9-ua
+@A_A^A]
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+UVWATAUAVAWH
+A_A^A]A\_^]
+H SVWH
+x ATAUAVH
+l$bt)L
+ A^A]A\
+|$ AVH
+ H3E H3E
+ffffff
+ffffff
+D8L$0uP
+H;xXu5
+AUAVAWH
+u4I9}(
+;I9}(tiH
+0A_A^A]
+UVWATAUAVAWH
+`A_A^A]A\_^]
+@USVWATAUAVAWH
+d$dD;d$lt\
+A_A^A]A\_^[]
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+WAVAWH
+9t$Pu	
+SVWATAUAWH
+A_A]A\_^[
+B(I9A(u
+SVWATAUAVAWH
+A_A^A]A\_^[
+t$ WATAUAVAWH
+ A_A^A]A\_
+UVWATAUAVAWH
+ A_A^A]A\_^]
+L8CBiometricDevice
+QUEUE_CONTEXT
+>WdfPowerDeviceInvalid
+WdfPowerDeviceD0
+WdfPowerDeviceD1
+WdfPowerDeviceD2
+WdfPowerDeviceD3
+WdfPowerDeviceD3Final
+WdfPowerDevicePrepareForHibernation
+WdfPowerDeviceMaximum
+PowerActionNone
+PowerActionReserved
+PowerActionSleep
+PowerActionHibernate
+PowerActionShutdown
+PowerActionShutdownReset
+PowerActionShutdownOff
+PowerActionWarmEject
+PowerActionDisplayOff
+[Driver] D '%s' enter.
+[Driver] D '%s' leave.
+[Driver] E error at %s[%s:%d]: '%s'.
+[Driver] D ThreadMain creating...
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\ThreadMain.h
+ThreadMain::ThreadMain
+[Driver] E error at %s[%s:%d]: CreateThread(..) = '%x' failed.
+[Driver] D Deleted ThreadMain.
+[Driver] V lock entry threadid %d
+[Driver] W mutex failed(%x).
+[Driver] V lock done
+[Driver] V unlock entry threadid %d
+[Driver] V unlock done
+CaptureDateEvtRequestCancel
+[Driver] I CaptureDateEvtRequestCancel 0x%p
+[Driver] D RequestCancel lock.
+[Driver] I ##### Cancelled:0x%p. #####
+[Driver] D RequestCancel unlock.
+[Driver] I Delete capture Thread!
+WinbioDriverUmdfCreateDevice
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\Device.cpp
+CBiometricDevice::WinbioDriverUmdfCreateDevice
+[Driver] E error at %s[%s:%d]: WdfDeviceCreate(..) = '%x' failed.
+[Driver] E error at %s[%s:%d]: WdfDeviceCreateDeviceInterface(..) = '%x' failed.
+[Driver] E error at %s[%s:%d]: WinbioDriverUmdfQueueInitialize(..) = '%x' failed.
+WinbioDriverEvtDevicePrepareHardware
+UsbTarget init failed.
+CBiometricDevice::WinbioDriverEvtDevicePrepareHardware
+[Driver] E error at %s[%s:%d]: CreateEvent fail 0x%x
+[Driver] E error at %s[%s:%d]: ff_device_init_driver failed.
+[Driver] I Device init suc
+WinbioDriverEvtDeviceReleaseHardware
+WinbioEvtDeviceD0Entry
+[Driver] I '%s' enter.
+[Driver] I '%s' leave.
+WinbioEvtDeviceD0Exit
+[Driver] D System going to %s(%d) state.
+WinbioEvtDeviceSelfManagedIoInit
+WinbioEvtDeviceSelfManagedIoCleanup
+WinbioEvtDeviceSelfManagedIoStart
+[Driver] D g_TranslateError = %d inAppTest = %d
+[Driver] I Device is disconnected
+[Driver] D Pre Capture flag: %d
+WinbioEvtDeviceSelfManagedIoSuspend
+OnWdfRequestCompletePendingCaptureData
+[Driver] I <<<<< Complete the request: 0x%p. >>>>>
+OnCaptureDone
+[Driver] I resume idle in capture done
+OnCaptureData
+[Driver] I m_pPendingCaptureDataRequest = 0x%p, Request = 0x%p
+[Driver] W Already have a pending capture request, directly completed.
+CBiometricDevice::OnCaptureData
+[Driver] E error at %s[%s:%d]: WdfRequestRetrieveInputBuffer failed(%x).
+[Driver] E error at %s[%s:%d]: WdfRequestRetrieveOutputBuffer failed(%x).
+[Driver] E error at %s[%s:%d]: Invalid inputBufferSize.
+[Driver] E error at %s[%s:%d]: Invalid outBuffer(s: %d).
+[Driver] I RequiredBufferSize=0x%lx, outputBufferSize=0x%lx.
+[Driver] D Insufficient cache.
+[Driver] I purpose 0x%lx, format type 0x%lx, format owner 0x%lx, data type 0x%lx.
+[Driver] E error at %s[%s:%d]: Does not support purpose: %d.
+[Driver] E error at %s[%s:%d]: Does not support this format.
+[Driver] E error at %s[%s:%d]: Does not support this data type.
+[Driver] D judge delete pThreadMain
+[Driver] D to delete pThreadMain
+[Driver] D delete pThreadMain done
+[Driver] D Capture request count: %d
+[Driver] I Request has cancel, return funtion
+[Driver] I 3.5.7911.4780
+DriverEntry
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\Driver.cpp
+[Driver] E error at %s[%s:%d]: WdfDriverCreate failed %!STATUS!
+WinbioDriverUmdfEvtDeviceAdd
+WinbioDriverUmdfEvtDriverContextCleanup
+Command successful
+args error
+timeout error
+invalid master key
+invalid cmd and master key
+invalid cmd
+Low-level transfer error
+Esd check failed
+The interrupt is a interference signal
+No detected finger
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\event_report.cpp
+ff_event_register
+[Driver] E error at %s[%s:%d]: EventRegister error 0x%x
+[Driver] I ft_feature_iocontrol_StopIdle ============================
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\feature.cpp
+ft_feature_iocontrol_StopIdle
+[Driver] E error at %s[%s:%d]: Stop idle fail
+[Driver] I ft_feature_iocontrol_ResumeIdle ============================
+[Driver] V '%s' enter.
+[Driver] V '%s' leave.
+ff_device_enable_Interrupt
+ff_device_disable_Interrupt
+ff_device_clean_level_interrupt
+[Driver] I cleaning interrupt...
+[Driver] W <-:Enter sensor mode  failed, try again (%d/%d).
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\ff_device.cpp
+CBiometricDevice::ff_device_clean_level_interrupt
+[Driver] E error at %s[%s:%d]: failed to restore from device error.
+ff_device_init
+[Driver] I TODO: re-power the fingerprint module...
+[Driver] I initializing the chip.
+CBiometricDevice::ff_device_init
+[Driver] E error at %s[%s:%d]: ff_sc_chip_init fail.
+on_device_died
+[Driver] W ff_device_init(..) failed, try again (%d/%d).
+[Driver] W failed to restore from device error, try again (%d/%d).
+Enter sensor mode failed
+CBiometricDevice::on_device_died
+ff_device_init_driver
+ff_sc_GetSCFirmwareVersion failed.
+CBiometricDevice::ff_device_init_driver
+SYSTEM\CurrentControlSet\Control\FocalFP
+FwCheckBypass
+[Driver] D ff_sc_local_DownloadSCFirmware return %x
+[Driver] I version.driver			: %s
+[Driver] I version.firmware		: %s
+[Driver] I version.encryption		: %s
+[Driver] W RegOpenKeyEx failed(%d)
+[Driver] W RegQueryValueEx failed(%d)
+c:\focaltech\
+FT920_APP_
+A required pointer is null.
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\ff_sc.h
+ff_sc_WriteData
+[Driver] D write cmd( 0x%02x, ... )
+ff_sc_ReadData
+Unknown exception
+bad array new length
+string too long
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\ff_sc.cpp
+ff_sc_DataWrite
+ff_sc_CalcBCC
+[Driver] E error at %s[%s:%d]: A required pointer is null.
+ff_sc_GetSCFirmwareVersion
+ff_sc_write_cmd fail.
+CBiometricDevice::ff_sc_GetSCFirmwareVersion
+ff_sc_ReadData fail.
+[Driver] I MCU fw version: %s
+ff_sc_SetupBootLoaderMode
+ff_sc_read_st fail.
+CBiometricDevice::ff_sc_SetupBootLoaderMode
+ff_sc_AntiMistouch
+[Driver] D ATC enable
+[Driver] D ATC disable
+[Driver] D Immediately ATC disable
+CBiometricDevice::ff_sc_AntiMistouch
+ff_sc_WriteData fail.
+ff_sc_ReadInfo_directly
+CBiometricDevice::ff_sc_ReadInfo_directly
+[Driver] E error at %s[%s:%d]: ff_sc_WriteData fail.
+[Driver] E error at %s[%s:%d]: ff_sc_ReadData fail.
+ff_sc_WriteInfo
+CBiometricDevice::ff_sc_WriteInfo
+ff_sc_ReadSfr
+CBiometricDevice::ff_sc_ReadSfr
+ff_sc_ReadSram
+CBiometricDevice::ff_sc_ReadSram
+ff_sc_CustomDataWrite
+CBiometricDevice::ff_sc_CustomDataWrite
+ff_sc_WriteReadData
+CBiometricDevice::ff_sc_WriteReadData
+[Driver] E error at %s[%s:%d]: can't wake up the sc device.
+The sc device is currently busy.
+ff_sc_query_st_status
+CBiometricDevice::ff_sc_query_st_status
+[Driver] W STM is busy now or sleeping.
+ff_sc_read_app_info_directly fail.
+CBiometricDevice::ff_sc_query_device_status
+ff_sc_query_finger_status
+CBiometricDevice::ff_sc_query_finger_status
+ff_sc_check_alive
+CBiometricDevice::ff_sc_check_alive
+ff_sc_enter_lowpower
+CBiometricDevice::ff_sc_enter_lowpower
+ff_sc_check_alive_perfect
+CBiometricDevice::ff_sc_check_alive_perfect
+ff_sc_check_health
+[Driver] I Health checking...
+CBiometricDevice::ff_sc_check_health
+[Driver] E error at %s[%s:%d]: The ChipID(%x) is not correct.
+[Driver] I device is reset.
+ff_sc_write_app_info fail.
+[Driver] W device is dead.
+[Driver] E error at %s[%s:%d]: A communication error may have occurred.
+ff_sc_GetImage
+[Driver] W FP module is not ready.
+CBiometricDevice::ff_sc_GetImage
+[Driver] W The buf is not enough.
+ff_sc_ReadSram fail.
+ff_sc_GetSCUID
+CBiometricDevice::ff_sc_GetSCUID
+ff_sc_GetUpgradeSTCount
+CBiometricDevice::ff_sc_GetUpgradeSTCount
+ff_sc_GetMkeysStateFromST
+CBiometricDevice::ff_sc_GetMkeysStateFromST
+[Driver] D =====ClearImage=====
+ff_sc_GetImageStateFromDev
+CBiometricDevice::ff_sc_GetImageStateFromDev
+unknown
+ff_sc_check_DownloadSCFW
+[Driver] I '%s' leave1. ret = %d
+[Driver] I '%s' leave2. ret = %d
+ff_sc_local_DownloadSCFirmware
+FT9769_APP_RTS5813_USB_DEC_SV0.1_3760
+[Driver] D update sc fw fail: Unknown MCU
+[Driver] I Check whether it is necessary to download sc firmware...
+[Driver] D current in APP mode, need change to BootLoader mode.
+[Driver] D enter bootloader mode failed.
+[Driver] D will change to BootLoader mode.
+[Driver] I current in IAP mode, go update firmware
+[Driver] W 'ff_sc_DataWrite(tx_hashsign_buf, tx_len)' failed(%x), try again (%d/%d).
+exit bootloader mode failed.
+CBiometricDevice::ff_sc_local_DownloadSCFirmware
+[Driver] I ST FW length is: %d(pack_num: %d).
+[Driver] I downloading sc firmware(%s)...
+[Driver] D send the first package
+[Driver] W 'ff_sc_DataWrite(tx_buf, tx_len)' failed(%x), try again (%d/%d).
+[Driver] I download sc firmware is done.
+ff_sc_FirmwareUpdateByTool
+[Driver] D ParaSize       = %x
+[Driver] D para->head     = %x
+[Driver] D para->ln       = %d
+[Driver] D para->cmd      = %x
+[Driver] D para->flag     = %d
+[Driver] W 'ff_sc_DataWrite(cmd_para, ParaSize)' failed(%x), try again (%d/%d).
+CBiometricDevice::ff_sc_FirmwareUpdateByTool
+ff_sc_init_sleep_mode
+ff_sc_init_poa_mode
+ff_sc_st_config_power_mode
+[Driver] I Wake up the stm device...
+CBiometricDevice::ff_sc_st_config_power_mode
+[Driver] W unknown power mode.
+ff_sc_config_power_mode
+ff_sc_CustomDataWrite fail.
+CBiometricDevice::ff_sc_config_power_mode
+[Driver] V tries remainder = %d
+[Driver] E error at %s[%s:%d]: can't wake up the device.
+The device is currently busy.
+[Driver] W 'ff_sc_init_poa_mode()' failed(%x), try again (%d/%d).
+[Driver] W 'ff_sc_init_sleep_mode()' failed(%x), try again (%d/%d).
+[Driver] I switch to 'FF_POWER_MODE_DEEP_SLEEP' mode.
+ff_sc_config_device_mode
+FF_DEVICE_MODE_SCAN_IMAGE
+[Driver] I switch to '%s' mode.
+CBiometricDevice::ff_sc_config_device_mode
+FF_DEVICE_MODE_GESTURE
+wakeup the device fail.
+FF_DEVICE_MODE_POA
+FF_DEVICE_MODE_SENSOR
+ff_sc_check_parameters
+CBiometricDevice::ff_sc_check_parameters
+[Driver] E error at %s[%s:%d]: wrong resolution %d x %d.
+[Driver] E error at %s[%s:%d]: sensor resolution exceed %d x %d.
+[Driver] I sensor resolution		: %d x %d. ChipID: 0x%x
+ff_sc_fp_chip_init
+[Driver] I checking for FP firmware...
+Wake up fail.
+CBiometricDevice::ff_sc_fp_chip_init
+ff_sc_check_parameters error.
+config_device_mode idle fail.
+CBiometricDevice::ff_sc_setLogLevel
+[Driver] E error at %s[%s:%d]: ff_sc_setLogLevel mcuCmd fail.
+ff_sc_Enter_FDT_Down_Mode
+[Driver] I Enter fdt mode
+CBiometricDevice::ff_sc_Enter_FDT_Down_Mode
+ff_sc_Sensor_Initial
+[Driver] I Sensor initial
+CBiometricDevice::ff_sc_Sensor_Initial
+drvlevel
+mculevel
+algolevel
+%02d:%02d:%02d.%03d %s
+spi-mutex
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\ff_mutex.h
+MutexObject::MutexObject
+[Driver] E error at %s[%s:%d]: CreateMutex failed.
+[Driver] I The display is off.
+[Driver] I The display is on.
+[Driver] I The display is dimmed.
+[Driver] I From Ms to S0
+[Driver] I Enter Ms
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\PowerNotification.cpp
+PowerNotificationCallback
+[Driver] E error at %s[%s:%d]: received a null Setting parameter.
+ff_PowerNotificationInit
+CBiometricDevice::ff_PowerNotificationInit
+[Driver] E error at %s[%s:%d]: Failed to register for power state notifications, hr = 0x%x
+ff_PowerNotificationDeInit
+CBiometricDevice::ff_PowerNotificationDeInit
+[Driver] E error at %s[%s:%d]: Failed to unregister for power state notifications, hr = 0x%x
+WinbioDriverUmdfQueueInitialize
+[Driver] I %!FUNC! Queue 0x%p, Request 0x%p OutputBufferLength %d InputBufferLength %d IoControlCode 0x%x
+[Driver] I >>>>> IOCTL_BIOMETRIC_CAPTURE_ENCRYPTED_DATA: 0x%p. <<<<<
+[Driver] I >>>>> IOCTL_BIOMETRIC_CAPTURE_DATA: 0x%p. <<<<<
+[Driver] I  update_fw by app
+WinbioDriverUmdfEvtIoStop
+[Driver] D 'WdfRequestStopAcknowledge':0x%p.
+OnReset
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\Queue.cpp
+[Driver] E error at %s[%s:%d]: WdfRequestRetrieveOutputBuffer failed 0x%x
+[Driver] E error at %s[%s:%d]: %!FUNC!Output buffer NULL or too small to return size information.
+[Driver] E error at %s[%s:%d]: %!FUNC!Buffer too small - return size necessary in PayloadSize - 0x%x.
+OnGetSensorStatus
+onConnectSecure
+[Driver] E error at %s[%s:%d]: no device
+[Driver] E error at %s[%s:%d]: WdfRequestRetrieveOutputBuffer failed(s:%x, len:%d).
+[Driver] I D0 has exit
+[Driver] I onConnectSecure stop idle
+[Driver] D onConnectSecure lock.
+[Driver] I Connecting...
+[Driver] E error at %s[%s:%d]: ff_sc_WriteData failed(s:%x).
+[Driver] E error at %s[%s:%d]: ff_sc_ReadData failed(s:%x).
+[Driver] I Reconnecting...
+[Driver] D Intermediate CA1Size:%d, CA2Size:%d.
+[Driver] E error at %s[%s:%d]: IntermediateCA1 Insufficient cache (r:%d).
+[Driver] E error at %s[%s:%d]: IntermediateCA2 Insufficient cache (r:%d).
+[Driver] I onConnectSecure resume idle
+[Driver] D onConnectSecure unlock.
+onCaptureEncryptedData
+OnGetTestRst
+OnSensorActive
+[Driver] E error at %s[%s:%d]: WdfRequestRetrieveInputBuffer failed 0x%x
+[Driver] I record size: 0x%x
+[Driver] I OnSensorActive stop idle
+[Driver] I FW finger enroll: %d
+[Driver] I module fp template count: %d
+[Driver] D The Enrolled numbers are inconsistent.
+[Driver] I OnSensorActive resume idle
+OnSensorDeactive
+[Driver] I OnSensorDeactive resume idle
+OnEnterHlkTest
+OnExitHlkTest
+OnAdapterAlgMatch3Fail
+OnAdapterAlgMatchSuccess
+[Driver] I Match success!!!
+OnAppExit
+[Driver] D OnDownloadFw lock.
+OnDownloadFw
+[Driver] E error at %s[%s:%d]: Can't wake up the sc device.
+[Driver] E error at %s[%s:%d]: Download firmware test failed.
+[Driver] D OnDownloadFw unlock.
+OnGetSensorSize
+onSPIWrite
+[Driver] I stopIdle, onSpiWrite
+[Driver] I Enter app test
+[Driver] I Exit app test
+[Driver] E error at %s[%s:%d]: BulkWrite failed.
+[Driver] D SPI write %d:
+[Driver] I onSPIWrite resume idle
+onUsbBulkWriteRead
+[Driver] I stopIdle, onUsbBulkWriteRead
+[Driver] D onUsbBulkWriteRead lock.
+[Driver] I commit template
+[Driver] D onUsbBulkWriteRead unlock.
+[Driver] I onUsbBulkWriteRead resume idle
+onSPIRead
+[Driver] I stopIdle, opSpiRead
+[Driver] E error at %s[%s:%d]: BulkRead failed.
+[Driver] D SPI read %d:
+[Driver] I onSPIRead resume idle
+onGetSCUID
+[Driver] D onGetSCUID lock.
+[Driver] E error at %s[%s:%d]: ff_sc_GetSCUID failed.
+[Driver] D onGetSCUID unlock.
+onGetUpgradeSTCount
+[Driver] D onGetUpgradeSTCount lock.
+[Driver] E error at %s[%s:%d]: onGetUpgradeSTCount failed.
+[Driver] D onGetUpgradeSTCount unlock.
+onGetMkeysStateFromST
+[Driver] D onGetMkeysStateFromST lock.
+[Driver] E error at %s[%s:%d]: onGetMkeysStateFromST failed.
+[Driver] D onGetMkeysStateFromST unlock.
+onCleanInterrupt
+[Driver] D onCleanInterrupt lock.
+[Driver] D onCleanInterrupt unlock.
+OnGetFPUID
+[Driver] D OnGetFPUID lock.
+[Driver] E error at %s[%s:%d]: Can't wake up the FP device.
+[Driver] E error at %s[%s:%d]: ff_sc_ReadSfr failed.
+[Driver] D OnGetFPUID unlock.
+[Driver] E error at %s[%s:%d]: WdfDeviceSetPowerPolicyS0IdlePolicy(..) = '%x' failed.
+[Driver] E error at %s[%s:%d]: WdfDeviceAssignSxWakeSettings(..) = '%x' failed.
+OnAppUpdateFw
+[Driver] D OnAppUpdateFw para->cmd     = %x
+[Driver] D OnAppUpdateFw para->fw_size = %d
+[Driver] E error at %s[%s:%d]: enter bootloader mode failed.
+OnScanImage
+[Driver] I A request has been pending, directly completed.
+[Driver] D OnScanImage lock.
+[Driver] E error at %s[%s:%d]: Failed to config scan image mode.
+[Driver] E error at %s[%s:%d]: failed to scan image.
+[Driver] E error at %s[%s:%d]: Alloc buffer fail.
+[Driver] I Rescan image time:%4d ms.
+[Driver] E error at %s[%s:%d]: Rscan image fail status = %x.
+[Driver] D OnScanImage unlock.
+OnGetVersionInfo
+UsbTarget
+~UsbTarget
+[Driver] W 'BulkWrite(tx_buf, tx_len)' failed(%x), try again (%d/%d).
+[Driver] W 'BulkRead(&rx_buf->head, sizeof(ff_result_buf_t) + dlen, retries)' failed(%x), try again (%d/%d).
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\ScUsbWRInterface.cpp
+ScUsbWRObj::ProtoclReadData
+[Driver] E error at %s[%s:%d]: Insufficient buffer length: %d needed.
+[Driver] E error at %s[%s:%d]: Protocol error.
+[Driver] D The ln of the read may be wrong.
+[Driver] E error at %s[%s:%d]: BCC check error(r:%02x c:%02x).
+ThreadProc
+[Driver] W capture request has canceled, exit thread
+[Driver] W capture request may be cancelled, exit thread
+[Driver] I capture data resume idle
+[Driver] I set power policy from wake
+[Driver] I Capture request completed after resume idle
+[Driver] I Capture request completed!
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\ThreadMain.cpp
+ThreadMain::ThreadProc
+[Driver] E error at %s[%s:%d]: unlock<-:Can't wake up the sc device.
+[Driver] W no device
+[Driver] I Got finger touched.
+[Driver] E error at %s[%s:%d]: ff_sc_GetImageStateFromDev failed(%x).
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\ff_usb_taget.h
+UsbTarget::UsbTargetCreat
+[Driver] E error at %s[%s:%d]: WdfUsbTargetDeviceCreate(..) = '%x' failed.
+UsbTarget::ResourceCreat
+[Driver] E error at %s[%s:%d]: WdfRequestCreate(..) = '%x' failed.
+[Driver] I usb error recover
+[Driver] W WdfUsbTargetPipeResetSynchronously(m_UsbInputPipe, ..) = '%x' failed.
+[Driver] W WdfUsbTargetPipeResetSynchronously(m_UsbOutputPipe, ..) = '%x' failed.
+[Driver] W WdfUsbTargetDeviceResetPortSynchronously(..) = '%x' failed.
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\FtWbioDriverUmdf\USBTarget.cpp
+[Driver] E error at %s[%s:%d]: WdfRequestReuse(m_pUsbRequest, ..) = '%x' failed.
+[Driver] D BulkWrite %d:
+UsbTarget::BulkWrite
+[Driver] E error at %s[%s:%d]: pointer is NULL
+[Driver] E error at %s[%s:%d]: WdfMemoryCreate(..) = '%x' failed.
+[Driver] E error at %s[%s:%d]: WdfMemoryCopyFromBuffer(..) = '%x' failed.
+[Driver] I BulkWrite stop idle
+[Driver] E error at %s[%s:%d]: WdfUsbTargetPipeWriteSynchronously(..) = '%x' failed.
+[Driver] E WdfUsbTargetPipeWriteSynchronously(..) = '%x' failed.
+[Driver] E cmd: 0x%x
+UsbTarget::BulkRead
+[Driver] I BulkRead stop idle
+[Driver] E WdfUsbTargetPipeReadSynchronously(..) = '%x' failed.
+[Driver] E error at %s[%s:%d]: WdfUsbTargetPipeReadSynchronously(..) = '%x' failed.
+[Driver] D BulkRead %d:
+[Driver] D EnableRemoteWake
+UsbTarget::SetPowerPolicy
+[Driver] D DisableRemoteWake
+UsbTarget::DisableRemoteWake
+UsbTarget::Init
+[Driver] E error at %s[%s:%d]: UsbTargetObj creat failed.
+[Driver] I Found %d interfaces.
+[Driver] E error at %s[%s:%d]: WdfUsbTargetDeviceGetInterface(..) = '%x' failed.
+[Driver] E error at %s[%s:%d]: Has %d endpoints, expected %d.
+[Driver] D Interrupt pipe:0x%p, EndpointAddress:%x, MaximumPacketSize: %d.
+[Driver] D BulkInput pipe:0x%p, EndpointAddress:%x, MaximumPacketSize: %d.
+[Driver] D BulkOutput pipe:0x%p, EndpointAddress:%x, MaximumPacketSize: %d.
+[Driver] E error at %s[%s:%d]: Input or output pipe not found.
+[Driver] I DeviceInfo.Traits   : 0x%x.
+[Driver] I IsDeviceHighSpeed   : %s
+[Driver] I IsDeviceSelfPowered : %s
+[Driver] I IsDeviceRemoteWakeable: %s
+[Driver] E error at %s[%s:%d]: SetPowerPolicy(..) = '%x' failed.
+[Driver] E error at %s[%s:%d]: ResourceCreat failed.
+DeInit
+__ff_version_init__
+3.5.7911.4780
+Wudfx2000: 
+FxDriverEntrydUm Enter PDRIVER_OBJECT_UM 0x%p
+FxDriverEntryUm: VersionBind status %08X
+FxDriverEntryUm: PDRIVER_OBJECT_UM 0x%p Successfully bound to version library
+FxDriverEntryUm: PDRIVER_OBJECT_UM 0x%p Successfully bound to class library if present
+FxDriverEntryUm: DriverEntry status %08X
+FxDriverEntryUm: PDRIVER_OBJECT_UM 0x%p Successfully returned from driver's DriverEntry
+bad allocation
+bad exception
+__based(
+__cdecl
+__pascal
+__stdcall
+__thiscall
+__fastcall
+__vectorcall
+__clrcall
+__eabi
+__swift_1
+__swift_2
+__ptr64
+__restrict
+__unaligned
+restrict(
+ delete
+operator
+`vftable'
+`vbtable'
+`vcall'
+`typeof'
+`local static guard'
+`string'
+`vbase destructor'
+`vector deleting destructor'
+`default constructor closure'
+`scalar deleting destructor'
+`vector constructor iterator'
+`vector destructor iterator'
+`vector vbase constructor iterator'
+`virtual displacement map'
+`eh vector constructor iterator'
+`eh vector destructor iterator'
+`eh vector vbase constructor iterator'
+`copy constructor closure'
+`udt returning'
+`local vftable'
+`local vftable constructor closure'
+ new[]
+ delete[]
+`omni callsig'
+`placement delete closure'
+`placement delete[] closure'
+`managed vector constructor iterator'
+`managed vector destructor iterator'
+`eh vector copy constructor iterator'
+`eh vector vbase copy constructor iterator'
+`dynamic initializer for '
+`dynamic atexit destructor for '
+`vector copy constructor iterator'
+`vector vbase copy constructor iterator'
+`managed vector copy constructor iterator'
+`local static thread guard'
+operator "" 
+operator co_await
+operator<=>
+ Type Descriptor'
+ Base Class Descriptor at (
+ Base Class Array'
+ Class Hierarchy Descriptor'
+ Complete Object Locator'
+`anonymous namespace'
+D:\Repository\FocaltechSVN\moc\project\asus\moc_driver\Driver\x64\Release\FtWbioDriverUmdf.pdb
+.text$di
+.text$mn
+.text$mn$00
+.text$x
+.text$yd
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.gfids
+.giats
+.rdata
+.rdata$r
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.xdata
+.xdata$x
+.edata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data$r
+.data$rs
+.kmdfclassbind$a
+.kmdfclassbind$c
+.kmdfclassbind$d
+.pdata
+_RDATA
+.rsrc$01
+.rsrc$02
+FtWbioDriverUmdf.dll
+FxDriverEntryUm
+DbgPrintEx
+ntdll.dll
+CloseHandle
+GetLastError
+InitializeCriticalSection
+EnterCriticalSection
+LeaveCriticalSection
+DeleteCriticalSection
+SetEvent
+ReleaseMutex
+WaitForSingleObject
+CreateEventW
+CreateThread
+GetCurrentThreadId
+RegisterTraceGuidsW
+UnregisterTraceGuids
+GetTraceLoggerHandle
+GetTraceEnableLevel
+GetTraceEnableFlags
+MultiByteToWideChar
+EventRegister
+EventUnregister
+EventProviderEnabled
+EventWrite
+ResetEvent
+RegCloseKey
+RegOpenKeyExA
+RegQueryValueExA
+OutputDebugStringA
+GetLocalTime
+CreateMutexA
+WTSGetActiveConsoleSessionId
+PowerSettingRegisterNotification
+PowerSettingUnregisterNotification
+WTSQuerySessionInformationW
+WTSFreeMemory
+TraceMessage
+GetTickCount
+QueryPerformanceCounter
+KERNEL32.dll
+ADVAPI32.dll
+api-ms-win-power-setting-l1-1-0.dll
+WTSAPI32.dll
+memset
+__stdio_common_vsprintf_s
+_invalid_parameter_noinfo_noreturn
+strncmp
+strcmp
+__stdio_common_vsprintf
+malloc
+api-ms-win-crt-string-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+__C_specific_handler
+IsDebuggerPresent
+GetCurrentProcessId
+GetSystemTimeAsFileTime
+InitializeSListHead
+RtlPcToFileHeader
+RtlUnwindEx
+RaiseException
+InterlockedFlushSList
+SetLastError
+FlsAlloc
+FlsGetValue
+FlsSetValue
+FlsFree
+InitializeCriticalSectionEx
+EncodePointer
+_callnewh
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_register_onexit_function
+_execute_onexit_table
+_crt_atexit
+_cexit
+_initterm
+_initterm_e
+terminate
+strcpy_s
+calloc
+ahi`!h
+K{D*FiF
+#F*F0F
+fJF)F F&`NF
+pGpGpGpG
+ pGpGpGpG8
+ j8D b F
++F2F!F@F
+#\b\cT"T@
+ j(D b
+SIGRTMEM: Out of heap memory
+: Heap memory corrupted
+iF(F"F
+5F@F)F
+iF F*F
+@F)F"F
+jF@F)F
+iF F*F
+5F@F)F
+iF F*F
+@F)F"F
+jF@F)F
+iF F*F
+flash write error.
+flash write error..
+BapGp 
+ pGpG*H`!
+apG5DO
+hpG F)F
+0F)F"F
+0F)FJF
+`pG F)F2F
+k8FHG 
+!pG1F2F
+ h2FAm8FHG
+FpG F!FJF
+8x1F*F
+pG F!F
+ h2FAk8FPG
+QFpG>FV
+m8FHG h:F
+l0FHG h:FAl0FHG
+ F!FBF
+ h2FAk8FHG
+k8FHGO
+ F!FBF
+FxCpG(F)F"F
+2F1F0FpG
+ F1F*F
+!	"pGA
+ F1F*F
+(5FpGM
+@UHAh!
+"%"$ $"%
+D%D$@$D%
+iF FP"
+ L'` 7
+`"a(h@
+CH|a@h
+$xa8h@
+ Usb_BulkOutBd ERROR: %d
+,9>MQWgx
+USB DFU Device
+Generic
+PFBF!F
+@F@-.F(
+ FAF2F
+PF!FBF
+PFBF!F
+PF!FBF
+@F@-!F.F(
+jF F !
+ppbpj@
+@F)F:F
+!A`pGpG
+N,M-L0y1h
+PNPL0h@
+EO5"EMO
+F F)F#
+$8F)F2F
+:\Q@9T
+!"F3F	
+ F!FJF
+PFYFBF
+@FAF"F
+(h:FAk
+(h:FAj0F
+(h:FAk
+G h2FAj8F
+ h2FAj
+ h2FAj
+h2FAk8F
+G h:FAm0F
+ h:FAk
+ h:FAm
+ h2FAl8F
+ h2FAl
+ h:FAm
+ F!F2F
+ F!F2F
+AFBF8F
+9FF	XF2F
+ FAF*F
+	H@z q
+$-/7AE
+}!q@}`q
+8FQF "
+ )Fxp0F
+iIhy	h
+eIhy	h
+ api_%s_core_
+v1.0.9
+flash erase error !
+a2FXFo
+fp_flash_set error.
+fp_flash_set error..
+flash read error.
+flash read error..
+F8F!FBFO
+)F@DJF
+	snHeI
+)abI)`@
+FT93XX_Sleep
+FT93XX_FDT_DOWN_DETECT
+FT93XX_FDT_UP_DETECT
+focaltech:ft93xx:core[%04d]: ...TryReadSysIntFlag: 0x%x
+focaltech:ft93xx:core[%04d]: got e_Int_RST interrupt.
+focaltech:ft93xx:core[%04d]: configure spi mode failed(%d).
+ft93xx_crc_verification
+focaltech:ft93xx:fdt[%04d]: start auto fdt [%s] scan
+ft93xx_fdt_base_fail_check
+focaltech:ft93xx:fdt[%04d]: unnormal case, use fdt tx on base
+"F!F F
+damaged
+focaltech:ft93xx:fdt[%04d]: fdt dac: %d, stable count: %d
+focaltech:ft93xx:fdt[%04d]: fdt base check result: [%s]
+VCjHjI
+ZCIHFI
+focaltech:ft93xx:fdt[%04d]: inv case detected, at block:%d
+ focaltech:ft93xx:fdt[%04d]: last chip mode:%x
+focaltech:ft93xx:fdt[%04d]: return out 4
+focaltech:ft93xx:fdt[%04d]: return out 3
+@FZ!:F
+ focaltech:ft93xx:fdt[%04d]: open short read data: 0x%x
+focaltech:ft93xx:afe[%04d]: chip feature, %s
+ focaltech:ft93xx:afe[%04d]: unknow foundry, check it later
+ focaltech:ft93xx:afe[%04d]: got foundry: %s
+$XCPCG
+success
+focaltech:ft93xx:img[%04d]: get image dac [%s], auto dac: %d
+K"F!F F
+F*FsF[
+;oh>Dn`2
+rABF#F
+ )FrF"
+ )FrF"
+#EFbFF
+ focaltech:ft93xx:img[%04d]: Got power noise
+2F`H+F
+ focaltech:ft93xx:img[%04d]: Temp_Min: %d
+focaltech:ft93xx:img[%04d]: Raw_Min:%d  Raw_Max:%d
+ focaltech:ft93xx:img[%04d]: half: %d, uiTempSum: %d(thr: %d)
+!*F3F8
+!*F3F8
+ focaltech:ft93xx:img[%04d]: Left_Point: %d, Right_Point: %d
+focaltech:ft93xx:img[%04d]: case 4 left fail and right ok
+focaltech:ft93xx:img[error] at %s[%s:%04d]: wrong parameters
+ft93xx_img_get_delta_mse
+focaltech:ft93xx:img[%04d]: pxiel over flow cnt: %d
+ focaltech:ft93xx:img[%04d]: last chip mode: %x
+focaltech:ft93xx:img[%04d]: last mode is fdt mode return
+ 0s0rpz
+focaltech:ft93xx:core[%04d]: got chip version: %c
+!rHAwpG
+ft93xx_mode_init_sram_check
+ft93xx_otp_efuse_read
+ focaltech:ft93xx:core[%04d]: '%s' enter
+ focaltech:ft93xx:core[%04d]: got undesired device id: 0x%04x
+ focaltech:ft93xx:core[%04d]: got unexpected interrupt.
+focaltech:ft93xx:core[%04d]: fdt up check again failure.
+ focaltech:ft93xx:spi[%04d]: correct foundry got, is: %s
+focaltech:ft93xx:afe[%04d]: set chip vio %s success
+focaltech:ft93xx:img[%04d]: set %safe scan rate %dM
+focaltech:ft93xx:img[%04d]: afe scan rate need be less than 5M
+focaltech:ft93xx:img[%04d]: set afe scan rate 2M tx
+U!zHjx	
+focaltech:ft93xx:core[%04d]: ----------fdt config----------
+focaltech:ft93xx:core[%04d]: detect freq:               %d
+ !hJ~B
+focaltech:ft93xx:img[error] at %s[%s:%04d]: get fdt base fail
+focaltech:ft93xx:img[error] at %s[%s:%04d]: get img base fail
+focaltech:ft93xx:img[%04d]: return: 0x%x
+  # '2F
+'I	h	h
+!(` h@
+SCB Status Register:
+HardFault Status Register = 0x%08x
+MemManage Fault Address Register = 0x%08x
+BusFault Address Register = 0x%08x
+hF!F "
+a!by@ab
+abi!cQ@
+ F)FBF
+%0FAF*F
+N0IF:F
+8FIFJF
+HFIFBF
+HFIFBF
+0"`f0 
+D"`fD 
+"`f  ~I
+nImH`f  
+iI F "
+8335DC163BB124B65129C96FDE933D8D723A70AADC873D6D54A7BB0D
+01DB42
+14DEF9DEA2F79CD65812631A5CF5D3ED
+HFIF2F
+XF9F:F
+0F1FJF
+y1F2FHF
+z#@F!F
+6 FBF1F
+&`Y@t@O
+\ 0i@Q@
+'p~@ROp@
+%P=Oh@O
+y@6Oi@
+&`y@q@
+" DFr@P
+" s@Y@
+L 0c@Y@Q@*
+b@LD2D
+N@)D4D
+td&@F@@D1D
+@T@4DJ
+<@2DD@(D"D
+@L@)D D
+|@/D!D
+<@D@XD"D
+<@7DT@
+@@DO@:D
+@JDG@<D
+@)Dg@8D
+'@TDW@9D
+@2DG@<D
+@`DO@:D
+'@tDW@9D
+qQK@#D
+3C\@"D
+r"T@ D
+0pD@!D
+qQL@#D
+3C\@"D
+r"T@ D
+0pD@!D
+qQL@#D
+3C\@"D
+r"T@ D|L D
+0pD@!DyL!D
+qQL@#DuL#D
+3C\@"DqL"D
+YD\@ DnL D
+!DjL!D
+#DfL#D
+"DbL"D
+ID\@ D^L D
+sDT@!D[L!D
+#DWL#D
+"DSL"D
+9D\@ DOL D
+1DZ@"D@L"D
+CDD@!D;L!D
+`DT@#D6L#D
+Pf@Oj0D
+>D1DqDO
+:D2DrDO
+;D3DsDO
+<D4DtDO
+F8D0DpDO
+9D1DqDO
+:D2DrDO
+;D3DsDO
+W<D4DtDO
+8D0DpDO
+W9D1DqDO
+W:D2DrDO
+W;D3DsDO
+UB@*D`
+\)D9DO
+SL@#Da
+V D8DO
+\1D9DO
+Q,DdDO
+Ti@!De
+QL@4Da
+W)DaDO
+Rw@:Df
+U#DcDO
+U)DaDO
+U)DaDO
+W:DbDO
+U)D9DO
+Q)D9DO
+S#D;DO
+T,D<DO
+T D8DO
+T!D9DO
+;D3D#DO
+=D5D%D
+8D0DpDO
+9D1DqDO
+:D2DrDO
+W;D3DsDO
+=D5DuDO
+8D0DpDO
+W9D1DqDO
+:D2DrDO
+;D3DsDO
+W=D5DuDO
+W8D0DpDO
+W9D1DqDO
+4D1N4D
+WO@^D=D
+cOj0DO
+G@ID<DO
+nIDE@O
+ve"D*D
+o@Pi0D
+`0D8D D
+iDD,D!D
+D<C D@
+m9DIDAD!D
+D@,@D@!
+q(i r(i
+rhi shi
+@<@5@,
+*FKi1F
+T8F!F6"
+9\2\Q@9T!\2\Q@!T
+FB@F1F
+9h(hHC0`
+iF0F*F
+0F1FBF
+@FAF2F
+HFIF:F
+PFQFZF
+8F9F*F
+8F9F*F
+0 `0Fp
+ )F2F#F
+(F)F"F
+(F)F"F
+PF!F:F
+qB#h1C
+q(i r(i
+rhi shi
+&{LwIyKzM
+@<@5@,
+@<@5@,
+(D(07)
+1H2I2J
+F2K3L3M4N4H
+$H%I%J
+F%K&L&M'N'H
+@<@5@,
+)F(0"F
+(DP0o)
+lHqJsK
+FkHsMtL
+FjHtNuI
+OHTJVK
+FNHVMWL
+FMHWNXI
+8J?N?O
+F7J@K@L
+Xhg&3g1
+)FP0"F
+F h`!@
+ !F*FO
+application keys
+(F9F2FCF
+master secret
+hF9F*F
+hF!FA"
+hFYFA"
+hFQF "
+hFIF@"
+0F!FZF
+ "PFAF
+connect
+identify
+reconnect
+sdcpcli_secret_agreement
+wL h@h
++L hAx
+~}|{zyxwvvutsrqqponnmllkjjihhgffeddccbaa``__^^]]\\[[ZZYYXXWWVVUUUTTSSRRRQQPPPOOONNMMMLLLKKKJJJIIIHHHGGGGFFFEEEDDDDCCCCBBBBAAA
+a4,3mL
+IUUUUU
+JKKOKN
+ pp_finger_priority == NULL
+-E-: memory alloc fail [%s]!!
+pp_subtpl_priority == NULL
+[MOC_ALG]
+F`h1h@
+# )hBx
+# )hrx
+PFJFAF
+XFJF9F
+#2F)F h
+#2F)F h
+#2F)F h
+ -E-: cnt_intersect_size error!!!!
+[MOC_ALG]
+h`9I0F	h
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ cur_sampletpl->pp_features == NULL
+-E-: memory alloc fail [%s]!!
+sample_to_temp_matrix == NULL
+ -V-: <- %s [%d]: exit.
+`HAi	y
+h`9I0F	h
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ cur_sampletpl->pp_features == NULL
+-E-: memory alloc fail [%s]!!
+sample_to_temp_matrix == NULL
+ -V-: <- %s [%d]: exit.
+HCBI	h
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -V-: quality_score: %d
+ p_image_buf == NULL
+-E-: memory alloc fail [%s]!!
+enroll_tpl == NULL
+..\..\capacitive_recognition\algorithm\flow\src\ft_flow.c
+tpl_pix_valid == NULL
+img_src_f_data == NULL
+img_suace_data == NULL
+C-V-: build template: min -> %d, max -> %d
+ -V-: <- %s [%d]: exit.
+feats_result == NULL
+JFAF(F
+7IHF	h
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ hist == NULL
+-E-: memory alloc fail [%s]!!
+..\..\capacitive_recognition\algorithm\alg\src\orientation.c
+ -V-: <- %s [%d]: exit.
+ZFQF8F
+_2I1K2O
+ -D-: g_subtpl_size: %d
+[MOC_ALG]
+ -D-: g_header_size: %d
+-D-: feature_size: %d
+-D-: binary_size: %d
+-D-: finger_size: %d
+jF9F F
+jF9F F
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -V-: <- %s [%d]: exit.
+HC1F	h
+nNoI0h	h
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -V-: <- %s [%d]: exit.
+p_src == NULL
+-E-: memory alloc fail [%s]!!
+p_feats_result == NULL
+..\..\capacitive_recognition\algorithm\flow\src\ft_flow.c
+p_feat_buf == NULL
+p_blur_img == NULL
+mag_mat == NULL
+ori_mat == NULL
+p_feat_buf_aux == NULL
+p_feat_buf_merge == NULL
+ -D-: enroll_relation -> fid: %d, start_num: %d, stop_num: %d
+[MOC_ALG]
+ OGLA-
+  `0`_H
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ p_feat_max == NULL
+-E-: memory alloc fail [%s]!!
+p_feat_min == NULL
+..\..\capacitive_recognition\algorithm\flow\src\ft_flow.c
+ -V-: <- %s [%d]: exit.
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+-V-: <- %s [%d]: exit.
+ -E-: binary range error!
+[MOC_ALG]
+(FRM)h
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ p_sample_tpl == NULL
+-E-: memory alloc fail [%s]!!
+p_temp_tpl == NULL
+H_matrix == NULL
+temp_point_pos == NULL
+sample_point_pos == NULL
+temp_pos == NULL
+sample_pos == NULL
+ -V-: <- %s [%d]: exit.
+#F*FPF/
+(FRM)h
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ p_sample_tpl == NULL
+-E-: memory alloc fail [%s]!!
+p_temp_tpl == NULL
+H_matrix == NULL
+temp_point_pos == NULL
+sample_point_pos == NULL
+temp_pos == NULL
+sample_pos == NULL
+ -V-: <- %s [%d]: exit.
+F("-I&
++I("(10
+hAC!a%`;
+ memory == NULL
+-E-: memory alloc fail [%s]!!
+..\..\capacitive_recognition\algorithm\core\src\core.c
+[MOC_ALG]
+hhBC0F
+DBC(i!i
+F=F<F !hF
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -V-: <- %s [%d]: exit.
+`Cqs`o
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+ sample_tpl == NULL
+-E-: memory alloc fail [%s]!!
+..\..\capacitive_recognition\algorithm\flow\src\ft_flow.c
+ -V-: <- %s [%d]: exit.
+*F!F@F
+*F!F0F
+VLPFah
+ g_enroll_fingers[fid] == NULL
+-E-: memory alloc fail [%s]!!
+..\..\capacitive_recognition\algorithm\flow\src\ft_flow.c
+[MOC_ALG]
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -I-: build_template fail, ret = %d
+ret == -1
+-E-: memory alloc fail [%s]!!
+..\..\capacitive_recognition\algorithm\flow\src\focal_algolib.c
+-I-: build_template fail, ret = %d ,qulity = %d
+-D-: Enroll finger without duplicated
+-D-: Enroll finish. fid is = %d, enroll_index = %d, ret = %d
+-V-: <- %s [%d]: exit.
+-D-: Enroll duplicated finger within finger_id = %d
+value == -1
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -V-: <- %s [%d]: exit.
+hRxBp	hJhB`
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -I-: build_template fail, ret = %d
+ret == -1
+-E-: memory alloc fail [%s]!!
+ret != 0
+ret != 0 && ret != -2
+..\..\capacitive_recognition\algorithm\flow\src\focal_algolib.c
+-V-: <- %s [%d]: exit.
+(R)F0h
+[MOC_ALG]
+EVAS-D-: load empty or invalid data!!
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+ ret != 0
+FOCAL_ALGO_INIT_EXIT
+-E-: [%s -> %s] ERROR!!
+..\..\capacitive_recognition\algorithm\flow\src\focal_algolib.c
+-D-: rows: %d
+-D-: cols: %d
+-D-: algo_size_limit: %d
+-D-: max_template_num: %d
+-D-: enroll_template_num: %d
+-D-: enroll_similarity_enable: %d
+-D-: enroll_duplicated_finger_enable: %d
+-D-: image_quality_enable: %d
+-D-: update_template_enable: %d
+-D-: log_level: %d
+-D-: record_buf: %p
+-D-: template_buf: %p
+-D-: flash_erase_size: %d
+-D-: update_frequency_num: %d
+-D-: use_desp_speed_up: %d
+-V-: <- %s [%d]: exit.
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+-V-: <- %s [%d]: exit.
+ ((uint32_t)raw_buf & 0x3) > 0
+-E-: memory alloc fail [%s]!!
+((uint32_t)isp_buf & 0x3) > 0
+..\..\capacitive_recognition\algorithm\flow\src\focal_algolib.c
+[MOC_ALG]
+((uint32_t)algo_buf & 0x3) > 0
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -D-: Update finish. finger_id is = %d, ret = %d
+-V-: <- %s [%d]: exit.
+MOC_FP_RECOGNITION_v4.4.2
+ -D-: %s
+[MOC_ALG]
+eKfIfJ
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -V-: <- %s [%d]: exit.
+g_template_update_info == NULL
+-E-: memory alloc fail [%s]!!
+cluster_buf == NULL
+..\..\capacitive_recognition\algorithm\flow\src\focal_algolib.c
+g_enroll_fingers[i] == NULL
+g_template_output_data == NULL
+g_match_priority == NULL
+g_duplicate_info == NULL
+g_curr_enroll_finger == NULL
+' (F)F
+mD@"qI(F
+@"@10F
+	@"fIHF
+@"@1PF
+ZI@"@1
+{@"@1XF
+EI@"@1
+mD@"qI(F
+@"@10F
+	@"fIHF
+@"@1PF
+ZI@"@1
+{@"@1XF
+EI@"@1
+mD@"qI(F
+@"@10F
+	@"fIHF
+@"@1PF
+ZI@"@1
+{@"@1XF
+EI@"@1
+ OGLAp
+F"N(x"O
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+-V-: <- %s [%d]: exit.
+ F	L!h
+)JhC a
+ n == NULL
+-E-: memory alloc fail [%s]!!
+shape == NULL
+ n->data == NULL
+..\..\capacitive_recognition\algorithm\core\src\core.c
+[MOC_ALG]
+G"N=F h1h
+ feat_pair->temp_pts == NULL
+-E-: memory alloc fail [%s]!!
+feat_pair->sample_pts == NULL
+[MOC_ALG]
+p}?fff?,
+p}?fff?,
+p}?fff?,
+G b!h7N8OO
+ init_feat_pair( &geo_mem->feat_tmp_pair, max_num ) < 0
+-E-: memory alloc fail [%s]!!
+[MOC_ALG]
+geo_mem->p_confidence == NULL
+geo_mem->p_graph_matrix == NULL
+geo_mem->p_angle_confidence == NULL
+geo_mem->p_angle_graph_matrix == NULL
+geo_mem->p_match_idx == NULL
+geo_mem->p_tmp_match_idx == NULL
+geo_mem->p_angle_match_idx == NULL
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -V-: <- %s [%d]: exit.
+(*p_src_jigsaw) == NULL
+-E-: memory alloc fail [%s]!!
+(*p_src_jigsaw)->pp_features == NULL
+(*p_src_jigsaw)->p_binary_simple == NULL
+lF#F*F1F8F
+lF#F*F1F8F
+ ")F F
+ n == NULL
+-E-: memory alloc fail [%s]!!
+n->shape == NULL
+n->data == NULL
+..\..\capacitive_recognition\algorithm\core\src\core.c
+[MOC_ALG]
+F@J0^?|
+F#F1F8F
+0qiRFxi
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+-V-: <- %s [%d]: exit.
+p_sample_tpl == NULL
+-E-: memory alloc fail [%s]!!
+p_temp_tpl == NULL
+H_matrix == NULL
+dst == NULL
+-E-: memory alloc fail [%s]!!
+buf == NULL
+[MOC_ALG]
+ -E-: ERROR: pointer is illegal!!!
+..\..\capacitive_recognition\algorithm\core\src\memory.c
+[MOC_ALG]
+`Ah9DA`
+ -E-: gm.used + size %d > limit %d. can't alloc !!!
+-E-: index + size %d > limit %d. can't alloc !!!
+..\..\capacitive_recognition\algorithm\core\src\memory.c
+[MOC_ALG]
+E]eD5D=D
+E]eD5D=D
+GCECFC
+	I8F	h
+`&I(F	h
+ temp_hist == NULL
+-E-: memory alloc fail [%s]!!
+..\..\capacitive_recognition\algorithm\alg\src\orientation.c
+[MOC_ALG]
+"L(F!h
+ -E-: dst_feats Allocate Error
+..\..\capacitive_recognition\algorithm\flow\src\ft_flow.c
+[MOC_ALG]
+U"F)F0F
+(F"F9F
+*FIFpi
+ OGLA,
+p"F1FXF
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+ p_src_template == NULL
+-E-: memory alloc fail [%s]!!
+p_src_template->pp_features == NULL
+-V-: <- %s [%d]: exit.
+ -V-: -> %s [%d]: enter.
+[MOC_ALG]
+-E-: memory alloc fail [%s]!!
+..\..\capacitive_recognition\algorithm\flow\src\ft_flow.c
+ -V-: <- %s [%d]: exit.
+\CDcD	
+\CDcD	
+#AF0F*i
+# !hrx
+# !hBx
+ fff?p
+jC?zSQ@n
+>B[n>W
+BA=IR?
+SL?b-^>
+G?b'!C!
+'a?Y4}>qZ
+A3mo?V
+/CH3&?
+m>?R{A
+eCPpY?*oG>
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ -V-: <- %s [%d]: exit.
+-V-: -> %s [%d]: enter.
+[MOC_ALG]
+ sample_tpl == NULL
+-E-: memory alloc fail [%s]!!
+fid == NULL
+..\..\capacitive_recognition\algorithm\flow\src\ft_flow.c
+update_flag == NULL
+ -V-: <- %s [%d]: exit.
+focal_algo_init
+focal_init_memory_addr
+focal_algo_enroll
+focal_algo_enroll_cancel
+focal_algo_identify
+focal_algo_update_template
+focal_algo_remove_template
+focal_algo_anti_spoofing
+><UQ<<
+2<Z-0<
+K.<>u,<
+@x;7Uw;
+*^;pa];
+'[;vnZ;
++V;dsU;
+T;LkS;
+R;5cQ;o
+J;}>J;~
+=;'f=;
+0;()0;
+/;G>/;
+.;eS.;
+*;n2*;
+);SX);
+(;9~(;
+%;xz%;
+#;`r#;
+!;Hj!;
+ ;K< ;
+;image_enhance
+build_binary_image
+init_jigsaw_t2
+init_jigsaw_t
+template_replace
+build_relation
+build_sample_subtpl_relation
+enroll_check_side_by_side
+verify_by_template
+enroll_save_template
+template_update
+verify_by_pruning
+build_template
+cock_tail_sort
+classify_feat
+calc_sift_feat
+calc_brisk_feat
+compute_match_bidirect_pair
+compute_match_pair
+match_template
+calc_pyramid_feat
+calc_fast_feat
+calc_feat_ori_with_map_u8
+calc_feat_ori_with_map_f32
+calc_feat_ori_with_map_u16
+calc_feat_ori
+=$|(>U
+#8}n">t
+t4>H(/
+Y>[a:>
+V?hJ%?T)
+G>(tL>
+=VW =/
+=]1Y@R
+e>pcB>">7>
+W&@+\2@
+O6@g~3?
+IsA :OA
+u1=kO!
+#(3>8.
+=T3f;wM@=
+/>\;I>E42>
+*>D!5<F
+RE{<@zk
+=PlO>1
+AtZ>(2
+;pOu=+c*
+Z=W}&>
+@"7(@x
+@V$H@M
+IsA :OA
+u1=kO!
+#(3>8.
+=T3f;wM@=
+/>\;I>E42>
+*>D!5<F
+RE{<@zk
+=PlO>1
+AtZ>(2
+;pOu=+c*
+Z=W}&>
+@"7(@x
+@V$H@M
+0123456789ABCDEF@0X
+0123456789abcdef@0x
+LUUUUU
+'f?FO-
+=0123456789abcdefxp
+0123456789ABCDEFXP
+-I-: build_template fail, ret = %d ,quality = %d , reject_cnt = %d 
+-D-: Identify finish. finger_id is = %d, update_template_flag = %d, ret = %d
+-D-: load_status: input data_size not alignment, give->%d, need->%d
+..\..\capacitive_recognition\algorithm\alg\src\image_processing.c
+..\..\capacitive_recognition\algorithm\flow\src\template_manager.c
+g_template_update_info->update_verify_template.pp_features == NULL
+..\..\capacitive_recognition\algorithm\alg\src\feature_matching.c
+-V-: match_template: src num -> %d, tmp num -> %d, pair num -> %d
+L&&jl66Z~??A
+Oh44\Q
+sb11S*
+uB!!c 
+D""fT**~;
+;d22Vt::N
+J%%o\..r8
+gg}V++
+jL&&Zl66A~??
+Sb11?*
+tX,,.4
+RRMv;;a
+MMUf33
+PPDx<<
+cB!!0 
+~~Gz==
+fD""~T**
+Vd22Nt::
+xxoJ%%r\..$8
+ppB|>>
+aa_j55
+UUxP((z
+&jL&6Zl6?A~?
+~=Gz=d
+"fD"*~T*
+2Vd2:Nt:
+x%oJ%.r\.
+a5_j5W
+=&&jL66Zl??A~
+g99KrJJ
+==Gzdd
+""fD**~T
+22Vd::Nt
+$$lH\\
+77Ynmm
+%%oJ..r\
+55_jWW
+D7q/;M
+[T:$6.
+[.:$6g
+j_FbT~
+h4,8$@_
+2\tHlWB
+PQAeS~
+~4[C)v
+201801010001
+WINUSB
+WINUSB
+h^j@GPm|_}
+[^H_JI
+LA\>Up
+sdcpcli_gen_rand
+=*\\E)
+vr8^T:l)U
+[Hard Fault Handler]
+R0 = 0x%08x
+R1 = 0x%08x
+R12 = 0x%08x
+R2 = 0x%08x
+R3 = 0x%08x
+PC = 0x%08x
+Current LR = 0x%08x
+xPSR = 0x%08x
+Configurable Fault Status Register Register = 0x%08x
+hard_fault_handler_c
+focaltech:ft93xx:core[%04d]: chips config mode: %d(0=sleep 1=wait touch 2=wait leave 6=gesture mode 7=vio_1p8 8=io_strength)
+focaltech:ft93xx:core[%04d]: got open/short interrupt, flag = %d(1->short, 2->open, 3->open&short)
+focaltech:ft93xx:core[%04d]: interrupt type: 0x%X(1=idle 2=down 4=up 8=man 10=inv 20=data 40=afeD 80=halfF 100=fullE 200=rst 400=esd 800=open/short)
+focaltech:ft93xx:core[%04d]: ----------img config----------
+focaltech:ft93xx:core[%04d]: ----------other config----------
+focaltech:ft93xx:core[%04d]: query event state: [%s].
+focaltech:ft93xx:core[%04d]: check communication success at %d.
+focaltech:ft93xx:core[%04d]: switch to '%s' mode.
+focaltech:ft93xx:core[error] at %s[%s:%04d]: unknown device mode.
+focaltech:ft93xx:core[%04d]: unknown power mode.
+focaltech:ft93xx:core[%04d]: host omit or miss interrupt to handle.
+focaltech:ft93xx:core[error] at %s[%s:%04d]: check chip communicate failure.
+focaltech:ft93xx:core[%04d]: '%s' leave.
+focaltech:ft93xx:core[%04d]: go ft93xx_wrong_base_check.
+focaltech:ft93xx:core[%04d]: '%s' enter.
+focaltech:ft93xx:core[%04d]: check inv interrup fail, then report fake interrupt.
+focaltech:ft93xx:core[error] at %s[%s:%04d]: failed to malloc memory.
+focaltech:ft93xx:core[%04d]: dcos:                      %d
+focaltech:ft93xx:core[%04d]: up thr:                    %d
+focaltech:ft93xx:core[%04d]: chop clk:                  %d
+focaltech:ft93xx:core[%04d]: down thr:                  %d
+focaltech:ft93xx:core[%04d]: ad times:                  %d
+focaltech:ft93xx:core[%04d]: inte times:                %d
+focaltech:ft93xx:core[%04d]: base reduce:               %d
+focaltech:ft93xx:core[%04d]: cal rng num:               %d
+focaltech:ft93xx:core[%04d]: dac up range:              %d
+focaltech:ft93xx:core[%04d]: raw step max:              %d
+focaltech:ft93xx:core[%04d]: dac statistic:             %d
+focaltech:ft93xx:core[%04d]: mse judge nonfinger:       %d
+focaltech:ft93xx:core[%04d]: bad pix replace value:     %d
+focaltech:ft93xx:core[%04d]: bad pix test dac reduce:   %d
+focaltech:ft93xx:core[%04d]: '%s' leave
+focaltech:ft93xx:core[%04d]: image base is not apporopriate, recalibration
+focaltech:ft93xx:core[%04d]: sn num: %.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x%.2x
+focaltech:ft93xx:core[error] at %s[%s:%04d]: got undesired device id: 0x%04x
+ft93xx_set_sensor_area
+../src/sensor/ft93xx.c
+ft93xx_probe_id
+ft93xx_config_device_mode
+ft93xx_config_spi_mode
+ft93xx_config_power_mode
+ft93xx_chipid_in_id_table
+ft93xx_show_cfg
+ft93xx_get_chip_serial_num
+ft93xx_init_chip
+FT93XX_FDT_DOWN_DETECT for power
+ft93xx_query_event_status
+ft93xx_chip_paramter_init
+ft93xx_init_memory
+focaltech:ft93xx:afe[%04d]: switch to idle mode fail, retry(%d/5)
+focaltech:ft93xx:afe[%04d]: cidri: %x f: %d(0:U 1:S 2:D 3:N) v: %d(0:A 1:B 2:C 3:D 4:E 5:F)
+focaltech:ft93xx:afe[%04d]: set chip vio %s fail, try again....
+focaltech:ft93xx:afe[%04d]: got unnormal chip id (0x%04x) at %d.
+focaltech:ft93xx:afe[%04d]: '%s' leave.
+focaltech:ft93xx:afe[%04d]: '%s' enter.
+focaltech:ft93xx:afe[error] at %s[%s:%04d]: adddress: 0x%4x usReadData: 0x%X usSramCheckData: 0x%X
+focaltech:ft93xx:afe[error] at %s[%s:%04d]: got undesired device id: 0x%04x
+../src/sensor/ft93xx/ft93xx_afe.c
+ft93xx_set_io_voltage
+io controlleable and open/short detectable
+gesture leave
+finger leave
+finger touch
+ft93xx_set_io_drive_strength
+nexchip
+gesture enter
+ft93xx_get_chip_features
+heart beat
+hw reset
+sw reset
+ft93xx_cfg_init
+open short
+unknow
+image ready
+gesture ready
+fw ready
+focaltech:ft93xx:fdt[%04d]: FT93XX_FDT_DELT_DOWN_LO = %d; FT93XX_FDT_DELT_UP_LO= %d 
+focaltech:ft93xx:fdt[%04d]: return out 1(normal fdt mode)
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: fdt manual scan not start, restart......
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: check fdt base failure, i = %d, data = %d.
+focaltech:ft93xx:fdt[%04d]: '%s' leave.
+focaltech:ft93xx:fdt[%04d]: prepare for fdt manual '%s' detection.
+focaltech:ft93xx:fdt[%04d]: '%s' enter.
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: fdt manual scan not start, restart.
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: got esd issue 1, go esd handle later, dac readout: %d calibrated dac: %d
+focaltech:ft93xx:fdt[%04d]: got fdt dac success: %d, middle: %d, lastmiddle: %d
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: got esd issue 3, go esd handle later, ReadOut Base: %d calibrated Base: %d
+focaltech:ft93xx:fdt[%04d]: block: %d, fdt usTmpBase_txoff: %d FdtBaseDown: %d diff: %d
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: find dac fail loop: %d, dac: %d, last: %d, MiddleTemp: %d
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: got esd issue 2, go esd handle later, diff = %d
+focaltech:ft93xx:fdt[%04d]: new fdt base[%d]: %d %d %d %d %d %d %d %d
+focaltech:ft93xx:fdt[%04d]: fdt raw diff[off-on]: %d %d %d %d %d %d %d %d
+focaltech:ft93xx:fdt[%04d]: fdt base error: %d %d %d %d %d %d %d %d
+focaltech:ft93xx:fdt[%04d]: ft93xx_fdt_up_check_again loop:%d Diff:%d %d %d %d %d %d %d %d
+focaltech:ft93xx:fdt[%04d]: fdt raw last   : %3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]: write fdt down base: %3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]: write fdt up base: %3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]: fdt raw current: %3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]:   DIFF :%3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]: DownBase :%3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]: UpBase :%3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]:      raw :%3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]:    raw :%3d %3d %3d %3d %3d %3d %3d %3d
+focaltech:ft93xx:fdt[%04d]: fdt calibration->try: %2d, dac: %3d, average: %4d
+focaltech:ft93xx:fdt[%04d]: fdt calibration->try:%2d, dac:%4d, average:%4d
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: fail to get dac, pls check module
+focaltech:ft93xx:fdt[%04d]: '%s leave
+focaltech:ft93xx:fdt[%04d]: desired chip id not found, use deault config
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: oops, fdt calibration fail
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: got esd issue 4, go esd handle later
+focaltech:ft93xx:fdt[%04d]: '%s enter
+focaltech:ft93xx:fdt[%04d]: get fdt dac [%s], auto dac: %d, bad pixel repalce val: %d, sensor status: %s
+focaltech:ft93xx:fdt[%04d]: tempdac: %d, fdt dac over flow
+focaltech:ft93xx:fdt[error] at %s[%s:%04d]: got undesired device id: 0x%04x
+focaltech:ft93xx:fdt[%04d]: set normal fdt detect frequency %d hz
+../src/sensor/ft93xx/ft93xx_fdt.c
+ft93xx_fdt_auto_dac_update
+ft93xx_fdt_base_stable_update
+ft93xx_fdt_get_tx_on_off_diff
+ft93xx_fdt_esd_check
+ft93xx_fdt_manual_check
+ft93xx_fdt_manual_for_esd_chk
+success
+ft93xx_fdt_mode_init
+ft93xx_fdt_manual_start
+focaltech:ft93xx:img[%04d]: Raw1: %d  %d  %d  %d  %d  %d  %d  %d  %d  %d  
+focaltech:ft93xx:img[%04d]: Raw2: %d  %d  %d  %d  %d  %d  %d  %d  %d  %d  
+focaltech:ft93xx:img[%04d]: IBaseAVGMiddle: %d, AVGMiddle: %d, ulMSE: %d(AVGMiddle <%d && ulMSE <%d triger)
+focaltech:ft93xx:img[%04d]: BaseAVGMiddle: %d, NewAVGMiddle: %d(NewAVGMiddle >%d triger)
+focaltech:ft93xx:img[error] at %s[%s:%04d]: BASE FAIL CODE: 0X%X(0x80:rawdata too big 0x100:rawdata too small 0x200:IMG crc err)
+focaltech:ft93xx:img[%04d]: ******Step1: clibration-->tx close(nav), diff=tx_close-tx_close******
+focaltech:ft93xx:img[%04d]: ******Step2: clibration-->tx open(nav), diff=tx_close-tx_close******
+focaltech:ft93xx:img[%04d]: ******Step3: get raw img-->tx open(img), diff=tx_close-tx_open******
+focaltech:ft93xx:img[%04d]: '%s' leave.
+focaltech:ft93xx:img[%04d]: '%s' enter.
+focaltech:ft93xx:img[%04d]: restore last dac
+focaltech:ft93xx:img[%04d]: Raw3: %d  %d  %d  %d  %d  %d  %d  %d  %d  %d
+focaltech:ft93xx:img[%04d]: get new better dac: %d, old_dac: %d
+focaltech:ft93xx:img[error] at %s[%s:%04d]: BASE already up out of range usHistMiddle: %d
+focaltech:ft93xx:img[%04d]: newDAC: %d, middle: %d
+focaltech:ft93xx:img[%04d]: pxiel over flow, dec inte times, current value: %d
+focaltech:ft93xx:img[%04d]: warning: abnormal state when calibration(tx_open_img), diff: %d, region: %d
+focaltech:ft93xx:img[%04d]: warning: abnormal state when calibration(tx_close_nav), diff: %d, region: %d
+focaltech:ft93xx:img[%04d]: warning: abnormal state when calibration(tx_open_nav), diff: %d, region: %d
+focaltech:ft93xx:img[error] at %s[%s:%04d]: find DAC fail loop: %d, dac: %d, last: %d, usMiddleTemp: %d
+focaltech:ft93xx:img[%04d]: new Left_Point: %d, Right_Point: %d
+focaltech:ft93xx:img[%04d]: SETDAC TOO SMALL writtenDac:%d ucSetDac:%d
+focaltech:ft93xx:img[%04d]: Got Min i:%d Temp_Sum:%d Min_Thr:%d
+focaltech:ft93xx:img[%04d]: Got Max i:%d Temp_Sum:%d Min_Thr:%d
+focaltech:ft93xx:img[%04d]: Raw_div:%d diff:%d Raw_Max:%d
+focaltech:ft93xx:img[%04d]: 'white_Point_Handleindex: %4d old: %4d around: %4d %4d %4d %4d new: %4d
+focaltech:ft93xx:img[error] at %s[%s:%04d]: BASE already down out of range usHistMiddle: %d, base: %4d %4d %4d %4d %4d
+focaltech:ft93xx:img[%04d]: img calibration->try:%2d, AVG DAC_Temp:%3d, ucLastDAC:%3d, usMiddleTemp:%4d
+focaltech:ft93xx:img[%04d]: usNavBaseavgTxDis: %d usBaseAvg: %d diff: %-4d
+focaltech:ft93xx:img[error] at %s[%s:%04d]: Got Empty Image
+focaltech:ft93xx:img[error] at %s[%s:%04d]: sensor may in esd case or too many bad pixels, skip step2 and step3, try next time
+focaltech:ft93xx:img[%04d]: '%s' leave
+focaltech:ft93xx:img[%04d]: desired chip id not found, use deault config
+focaltech:ft93xx:img[%04d]: case 3 left ok and right fail
+focaltech:ft93xx:img[error] at %s[%s:%04d]: input buffer can not be null
+focaltech:ft93xx:img[error] at %s[%s:%04d]: fail to get img dac, try again
+focaltech:ft93xx:img[%04d]: Too many failures, stop calibration
+focaltech:ft93xx:img[%04d]: power on or ESD revert initial return
+focaltech:ft93xx:img[%04d]: last mode: %s, current set as: %s return
+focaltech:ft93xx:img[%04d]: Base update success
+focaltech:ft93xx:img[%04d]: case 1 left and right both ok return direct
+focaltech:ft93xx:img[%04d]: case 2 left and right both fail return direct
+focaltech:ft93xx:img[%04d]: image dac is not in effective range, reset it
+focaltech:ft93xx:img[%04d]: usTempDAC: %d, image dac over flow
+focaltech:ft93xx:img[error] at %s[%s:%04d]: usCrcTmp: 0x%x, ram: 0x%x
+focaltech:ft93xx:img[error] at %s[%s:%04d]: got undesired device id: 0x%04x
+../src/sensor/ft93xx/ft93xx_image.c
+ft93xx_img_scan_data_at_nav_mode
+ft93xx_img_get_data_navmode
+ft93xx_img_auto_sdac_update_navmode
+ft93xx_img_base_update_navmode
+ft93xx_img_white_point_handle
+ft93xx_get_img_data_nav_shape
+ft93xx_update_base
+ft93xx_set_scan_rate
+ft93xx_wrong_base_check
+ft93xx_set_scan_rate_2m
+ft93xx_img_mode_init
+ft93xx_img_scan_start
+ft93xx_img_special_scan_start
+ft93xx_img_find_min_max_for_thickness_test
+focaltech:ft93xx:spi[error] at %s[%s:%04d]: unknow foundry, check it
+focaltech:ft93xx:spi[error] at %s[%s:%04d]: crc mismatch at addr: 0x%x, readout: 0x%x computed: 0x%x
+../src/sensor/ft93xx/ft93xx_spidrv.c
+RIPEMD160
+SHA512
+SHA224
+SHA384
+SHA256
+enroll
+Focaltech FT9769 ESS
+@@@@@@@@@AAAAA@@@@@@@@@@@@@@@@@@
+          
+firmware	
+  !!""##$$%%&&''(())**++,,
+) *!+",
++ & ,!%!,"'#)
+ FT9769_Coating_v1.
+e_release_20230223X
+APP_RTS5813_USB_DEC_SV0.1_3760
+@UNKOWN
+Washington1
+Redmond1
+Microsoft Corporation1.0,
+%Windows Hello Secure Devices PCA 20180
+211209232501Z
+301209233501Z0V1
+Microsoft Corporation1'0%
+Windows Hello 9F10CB1F CA 20210Y0
+3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+Whttp://www.microsoft.com/pkiops/crl/Windows%20Hello%20Secure%20Devices%20PCA%202018.crl0u
+Yhttp://www.microsoft.com/pkiops/certs/Windows%20Hello%20Secure%20Devices%20PCA%202018.crt0
+Washington1
+Redmond1
+Microsoft Corporation1>0<
+5Microsoft ECC Devices Root Certificate Authority 20170
+180125194938Z
+330125195938Z0
+Washington1
+Redmond1
+Microsoft Corporation1.0,
+%Windows Hello Secure Devices PCA 20180v0
+4http://www.microsoft.com/pkiops/Docs/Repository.htm
+ihttp://www.microsoft.com/pkiops/crl/Microsoft%20ECC%20Devices%20Root%20Certificate%20Authority%202017.crl0
+khttp://www.microsoft.com/pkiops/certs/Microsoft%20ECC%20Devices%20Root%20Certificate%20Authority%202017.crt0
+.?AVbad_array_new_length@std@@
+.?AVbad_alloc@std@@
+.?AVexception@std@@
+.?AVlogic_error@std@@
+.?AVlength_error@std@@
+.?AVbad_exception@std@@
+.?AVtype_info@@
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+210429000000Z
+360428235959Z0i1
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
+[K]taM?
+SA|X=G
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+jj@0HK4
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
+230626000000Z
+260721235959Z0
+Private Organization1
+280699001
+Hsinchu County1$0"
+FOCALTECH SYSTEMS CO., LTD.1$0"
+FOCALTECH SYSTEMS CO., LTD.0
+gp4b7s{86<,0
+Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0=
+http://www.digicert.com/CPS0
+http://ocsp.digicert.com0\
+Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0	
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+]i/*ZV
+20240826032549Z
+DigiCert, Inc.1;09
+2DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA0
+230714000000Z
+341013235959Z0H1
+DigiCert, Inc.1 0
+DigiCert Timestamp 20230
+Ihttp://crl3.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crl0
+http://ocsp.digicert.com0X
+Lhttp://cacerts.digicert.com/DigiCertTrustedG4RSA4096SHA256TimeStampingCA.crt0
+l2|X/gGe
+(f*^[0
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+220323000000Z
+370322235959Z0c1
+DigiCert, Inc.1;09
+2DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA0
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0 
+DigiCert Inc1
+www.digicert.com1$0"
+DigiCert Assured ID Root CA0
+220801000000Z
+311109235959Z0b1
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+]J<0"0i3
+v=Y]Bv
+http://ocsp.digicert.com0C
+7http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0E
+4http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0
+~qj#k"
+DigiCert, Inc.1;09
+2DigiCert Trusted G4 RSA4096 SHA256 TimeStamping CA
+240826032549Z0+
+/1(0&0$0"
+@WhA6o
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 20120
+240516221606Z
+250514221606Z0
+Washington1
+Redmond1
+Microsoft Corporation1;09
+2Microsoft Windows Hardware Compatibility Publisher0
+Microsoft Corporation1
+232825+5023010
+chttp://www.microsoft.com/pkiops/crl/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crl0
+ehttp://www.microsoft.com/pkiops/certs/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crt0
+j_K-/o
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+120418234838Z
+270418235838Z0
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 20120
+-g<'<V
+}PH.=C
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+p%|Yi1$
+Washington1
+Redmond1
+Microsoft Corporation1806
+/Microsoft Windows Third Party Component CA 2012
+(https://www.microsoft.com/en-us/windows 0
+20240827115059.141Z0
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:9200-05E0-D9471%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+231206184519Z
+250305184519Z0
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:9200-05E0-D9471%0#
+Microsoft Time-Stamp Service0
+"$1v.J
+Nhttp://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l
+Phttp://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0
+Washington1
+Redmond1
+Microsoft Corporation1200
+)Microsoft Root Certificate Authority 20100
+210930182225Z
+300930183225Z0|1
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+3http://www.microsoft.com/pkiops/Docs/Repository.htm0
+Ehttp://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z
+>http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0
+as.,k{n?,	x
+Washington1
+Redmond1
+Microsoft Corporation1%0#
+Microsoft America Operations1'0%
+nShield TSS ESN:9200-05E0-D9471%0#
+Microsoft Time-Stamp Service
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 20100
+20240827001415Z
+20240828001415Z0w0=
+v}=,jl
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+Washington1
+Redmond1
+Microsoft Corporation1&0$
+Microsoft Time-Stamp PCA 2010
+"MAn	i
