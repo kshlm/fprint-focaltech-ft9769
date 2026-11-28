@@ -1,8 +1,12 @@
-# Local upstream mirror used during the investigation
+# makepkg artifacts
+/src/
+/pkg/
+# local upstream mirror (SRCDEST) used during the investigation
 /libfprint/
-
-# Locally built packages
-*.pkg.tar.zst
+*.pkg.tar.*
+*.src.tar.*
+*.sig
+*.log
 
 # Python bytecode
 __pycache__/

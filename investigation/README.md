@@ -330,6 +330,24 @@ From then on, re-enrolling via `fprintd-enroll` deletes the old template properl
 `verify-no-match` ever reappears, run `tools/sensor-templates.py` first: orphans on the sensor
 are the first thing to rule out.
 
+### Retry messages (retry-msgs.patch, 1.94.100-5)
+
+The sensor's capture-error code is guidance, and the trace of a successful enrollment shows
+code 6 firing every third touch (`ok ok 6 ok ok 6 …`): *no movement since the last capture,
+shift the finger* — not "not centered". The driver used to report every non-zero code as
+`FP_DEVICE_RETRY_CENTER_FINGER`. It now maps per code; the user-visible text is fprintd's
+(stock) wording for the matching retry, e.g. for a press sensor in the PAM module:
+
+| sensor code | libfprint retry | fprintd result name | PAM text |
+|---|---|---|---|
+| 3/4 left/right, 2 too little area | `CENTER_FINGER` | `*-finger-not-centered` | Your finger was not centered, try touching the sensor again |
+| 6 no movement (enroll), 5 non-finger | `REMOVE_FINGER` | `*-remove-and-retry` | Remove your finger, and try touching the sensor again |
+| 1 quality, 7 other | `GENERAL` | `*-retry-scan` | Place your finger on the reader again |
+
+libfprint has no retry code whose stock text says "shift your finger"; that wording would
+need a patched fprintd (`pam/fingerprint-strings.h`; desktop UIs carry their own strings keyed
+on the same names).
+
 ---
 
 ## 9. Tools and how to continue

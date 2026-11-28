@@ -1,0 +1,75 @@
+--- a/libfprint/drivers/focaltech_moc/focaltech_moc.c
++++ b/libfprint/drivers/focaltech_moc/focaltech_moc.c
+@@ -411,6 +411,8 @@
+   ENROLL_RSP_ENROLL_CANCEL_REPORT,
+ };
+ 
++static FpDeviceRetry focaltech_moc_capture_retry (uint8_t error);
++
+ static void
+ enroll_status_report (FpiDeviceFocaltechMoc *self, int enroll_status_id,
+                       int data, GError *error)
+@@ -421,8 +423,9 @@
+     {
+     case ENROLL_RSP_RETRY:
+       {
++        /* data = the sensor's capture-error code */
+         fpi_device_enroll_progress (device, self->num_frames, NULL,
+-                                    fpi_device_retry_new (FP_DEVICE_RETRY_CENTER_FINGER));
++                                    fpi_device_retry_new (focaltech_moc_capture_retry (data)));
+         break;
+       }
+ 
+@@ -794,6 +797,34 @@
+   uint8_t remain;
+ };
+ 
++/* Translate the sensor's capture-error code into the libfprint retry whose
++ * stock message (fprintd/PAM/desktop) matches what the user should do:
++ *   3/4 left/right, 2 too little area  -> "not centered, try touching again"
++ *   6 no movement between enroll captures, 5 non-finger
++ *                                      -> "remove your finger, and try touching again"
++ *   1 quality, 7 other                 -> "place your finger on the reader again"
++ */
++static FpDeviceRetry
++focaltech_moc_capture_retry (uint8_t error)
++{
++  switch (error)
++    {
++    case ERROR_LEFT:
++    case ERROR_RIGHT:
++    case ERROR_SHORT:
++      return FP_DEVICE_RETRY_CENTER_FINGER;
++
++    case ERROR_NONFINGER:
++    case ERROR_NOMOVE:
++      return FP_DEVICE_RETRY_REMOVE_FINGER;
++
++    case ERROR_QUALITY:
++    case ERROR_OTHER:
++    default:
++      return FP_DEVICE_RETRY_GENERAL;
++    }
++}
++
+ static void
+ focaltech_moc_identify_capture_cb (FpiDeviceFocaltechMoc *self,
+                                    uint8_t               *buffer_in,
+@@ -827,7 +858,7 @@
+         }
+       else
+         {
+-          GError *retry = fpi_device_retry_new (FP_DEVICE_RETRY_CENTER_FINGER);
++          GError *retry = fpi_device_retry_new (focaltech_moc_capture_retry (capture_result->error));
+ 
+           fp_info ("focaltechmoc identify capture failed: %u", capture_result->error);
+           fpi_device_identify_report (FP_DEVICE (self), NULL, NULL, retry);
+@@ -1412,7 +1443,7 @@
+         }
+       else
+         {
+-          enroll_status_report (self, ENROLL_RSP_RETRY, self->num_frames, NULL);
++          enroll_status_report (self, ENROLL_RSP_RETRY, capture_result->error, NULL);
+         }
+ 
+       if (self->num_frames == fp_device_get_nr_enroll_stages (FP_DEVICE (self)))

@@ -18,6 +18,7 @@ driver.
 | `ft9769.patch` | Adds `2808:a753` to the `focaltech_moc` device ID table so the sensor is probed. |
 | `verify-retry.patch` | Reports a rejected capture during verify/identify as a retry with the real reason (e.g. finger not centred), instead of a false "no match" plus a double completion. |
 | `delete-fix.patch` | Makes deletes reach this firmware: it finds template UIDs from the `0xab` list when the `0xaf` user-ID table is unsupported, sends `0xa8`, and no longer reports success when nothing was deleted. This avoids orphan templates on the sensor causing `verify-no-match`. |
+| `retry-msgs.patch` | Maps the sensor's capture-error codes to fitting retry messages. Code 6 ("no movement between enrollment captures", i.e. *shift your finger*) used to be reported as "finger not centred"; it now asks to lift and touch again. Left/right and too-short keep "not centred"; quality/other become a generic retry. |
 | `trace.patch` | Optional debug-only protocol trace (`G_MESSAGES_DEBUG=all`). Kept for the investigation, but **not** applied by `PKGBUILD` and not part of the default package. |
 
 The investigation that found the delete/orphan-template issue, including the Windows
